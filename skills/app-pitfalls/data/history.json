@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-11-22",
+  "patterns": 47,
+  "checks": 199,
+  "reviews": 1020,
+  "bug_reports": 1248
+ },
+ {
+  "date": "2026-11-23",
+  "patterns": 48,
+  "checks": 403,
+  "reviews": 1360,
+  "bug_reports": 1248
+ },
+ {
+  "date": "2026-12-26",
+  "screened": 46387,
+  "patterns": 53,
+  "checks": 440,
+  "reviews": 1688,
+  "bug_reports": 10700
+ }
+]

@@ -1,0 +1,3465 @@
+{
+ "version": 3,
+ "patterns": 53,
+ "checks": 440,
+ "minor": 107,
+ "by_area": {
+  "access": {
+   "title": "Getting in",
+   "checks": 63,
+   "minor": 14
+  },
+  "updates": {
+   "title": "Updates and devices",
+   "checks": 24,
+   "minor": 6
+  },
+  "stability": {
+   "title": "Stability and speed",
+   "checks": 58,
+   "minor": 14
+  },
+  "money": {
+   "title": "Money",
+   "checks": 40,
+   "minor": 9
+  },
+  "data": {
+   "title": "Data people trust the app with",
+   "checks": 53,
+   "minor": 12
+  },
+  "interface": {
+   "title": "Interface and interruptions",
+   "checks": 49,
+   "minor": 13
+  },
+  "connected": {
+   "title": "Connected devices and media",
+   "checks": 18,
+   "minor": 4
+  },
+  "beyond": {
+   "title": "Not a code bug, still your rating",
+   "checks": 14,
+   "minor": 4
+  },
+  "state": {
+   "title": "State that should hold",
+   "checks": 45,
+   "minor": 11
+  },
+  "platform": {
+   "title": "The platform around the app",
+   "checks": 49,
+   "minor": 14
+  },
+  "rules": {
+   "title": "Rules the app must enforce",
+   "checks": 27,
+   "minor": 6
+  }
+ },
+ "patterns_list": [
+  {
+   "id": "login-fails",
+   "area": "access",
+   "title": "Login fails with correct credentials",
+   "checks": 9
+  },
+  {
+   "id": "login-loop",
+   "area": "access",
+   "title": "Login loop",
+   "checks": 6
+  },
+  {
+   "id": "logged-out",
+   "area": "access",
+   "title": "Keeps logging people out",
+   "checks": 9
+  },
+  {
+   "id": "verification-code",
+   "area": "access",
+   "title": "Verification code never arrives or is rejected",
+   "checks": 8
+  },
+  {
+   "id": "password-reset",
+   "area": "access",
+   "title": "Password reset does not work",
+   "checks": 6
+  },
+  {
+   "id": "signup-blocked",
+   "area": "access",
+   "title": "Cannot sign up",
+   "checks": 7
+  },
+  {
+   "id": "identity-check",
+   "area": "access",
+   "title": "Identity or biometric check fails",
+   "checks": 6
+  },
+  {
+   "id": "account-blocked",
+   "area": "access",
+   "title": "Account blocked with no explanation",
+   "checks": 5
+  },
+  {
+   "id": "forced-update-loop",
+   "area": "updates",
+   "title": "Forced-update wall with no way through",
+   "checks": 9
+  },
+  {
+   "id": "broke-after-update",
+   "area": "updates",
+   "title": "Broke right after an update",
+   "checks": 8
+  },
+  {
+   "id": "device-compat",
+   "area": "updates",
+   "title": "Dropped or unsupported devices",
+   "checks": 7
+  },
+  {
+   "id": "wont-open",
+   "area": "stability",
+   "title": "App will not open",
+   "checks": 9
+  },
+  {
+   "id": "crash-freeze",
+   "area": "stability",
+   "title": "Crashes or freezes during use",
+   "checks": 10
+  },
+  {
+   "id": "slow-heavy",
+   "area": "stability",
+   "title": "Slow, heavy, drains the phone",
+   "checks": 9
+  },
+  {
+   "id": "server-network",
+   "area": "stability",
+   "title": "Server errors, outages, and peak-time collapse",
+   "checks": 13
+  },
+  {
+   "id": "core-task-blocked",
+   "area": "stability",
+   "title": "The one job the app has does not complete",
+   "checks": 10
+  },
+  {
+   "id": "vague-not-working",
+   "area": "stability",
+   "title": "\"It just doesn't work\"",
+   "checks": 7
+  },
+  {
+   "id": "payment-fails",
+   "area": "money",
+   "title": "Payment fails",
+   "checks": 10
+  },
+  {
+   "id": "paid-not-delivered",
+   "area": "money",
+   "title": "Paid, but nothing to show for it",
+   "checks": 10
+  },
+  {
+   "id": "rewards-coupons",
+   "area": "money",
+   "title": "Coupons, points, and rewards do not apply",
+   "checks": 9
+  },
+  {
+   "id": "cancel-refund",
+   "area": "money",
+   "title": "Cannot cancel, refund, or leave",
+   "checks": 11
+  },
+  {
+   "id": "data-lost",
+   "area": "data",
+   "title": "Saved things disappear",
+   "checks": 9
+  },
+  {
+   "id": "stale-wrong-data",
+   "area": "data",
+   "title": "Shows stale or wrong information",
+   "checks": 10
+  },
+  {
+   "id": "location-address",
+   "area": "data",
+   "title": "Address, map, and location errors",
+   "checks": 8
+  },
+  {
+   "id": "notifications",
+   "area": "data",
+   "title": "Notifications missing, late, repeated, or stuck",
+   "checks": 9
+  },
+  {
+   "id": "redesign-regression",
+   "area": "interface",
+   "title": "Update removed or buried something people used",
+   "checks": 6
+  },
+  {
+   "id": "confusing-ui",
+   "area": "interface",
+   "title": "Confusing or cluttered interface",
+   "checks": 8
+  },
+  {
+   "id": "layout-input",
+   "area": "interface",
+   "title": "Broken layout and input fields",
+   "checks": 10
+  },
+  {
+   "id": "ads-interruptions",
+   "area": "interface",
+   "title": "Ads and prompts that block the app",
+   "checks": 7
+  },
+  {
+   "id": "links-navigation",
+   "area": "interface",
+   "title": "Links and back navigation go to the wrong place",
+   "checks": 10
+  },
+  {
+   "id": "bars-wrong-screen",
+   "area": "interface",
+   "title": "Bottom bar, toolbar, or floating button on the wrong screen",
+   "checks": 8
+  },
+  {
+   "id": "device-connection",
+   "area": "connected",
+   "title": "Paired device will not connect or respond",
+   "checks": 9
+  },
+  {
+   "id": "media-playback",
+   "area": "connected",
+   "title": "Playback, streaming, and calls break",
+   "checks": 9
+  },
+  {
+   "id": "service-ops",
+   "area": "beyond",
+   "title": "The service failed and the app took the blame",
+   "checks": 8
+  },
+  {
+   "id": "support-unreachable",
+   "area": "beyond",
+   "title": "No way to reach a human",
+   "checks": 6
+  },
+  {
+   "id": "scroll-state-lost",
+   "area": "state",
+   "title": "Scroll position, filter, or typed text resets",
+   "checks": 7
+  },
+  {
+   "id": "duplicate-actions",
+   "area": "state",
+   "title": "Things happen twice",
+   "checks": 8
+  },
+  {
+   "id": "i18n-rtl-ime",
+   "area": "platform",
+   "title": "Breaks in other languages",
+   "checks": 10
+  },
+  {
+   "id": "dark-mode",
+   "area": "platform",
+   "title": "Dark mode and theme mistakes",
+   "checks": 8
+  },
+  {
+   "id": "accessibility",
+   "area": "platform",
+   "title": "Accessibility failures",
+   "checks": 10
+  },
+  {
+   "id": "upload-download",
+   "area": "data",
+   "title": "Uploads and downloads fail or stall",
+   "checks": 9
+  },
+  {
+   "id": "os-integrations",
+   "area": "platform",
+   "title": "Widgets, share sheet, shortcuts, autofill, car and watch",
+   "checks": 8
+  },
+  {
+   "id": "input-validation",
+   "area": "rules",
+   "title": "Limits and validation are off by one or missing",
+   "checks": 10
+  },
+  {
+   "id": "empty-loading-states",
+   "area": "state",
+   "title": "Wrong empty, loading, and error states",
+   "checks": 8
+  },
+  {
+   "id": "settings-not-kept",
+   "area": "state",
+   "title": "A setting is ignored or switches itself back",
+   "checks": 8
+  },
+  {
+   "id": "privacy-permission-leaks",
+   "area": "rules",
+   "title": "Shows or keeps what it should not",
+   "checks": 10
+  },
+  {
+   "id": "platform-parity",
+   "area": "platform",
+   "title": "Works on one platform, not the other",
+   "checks": 6
+  },
+  {
+   "id": "sync-fails",
+   "area": "data",
+   "title": "Sync between devices or servers breaks",
+   "checks": 8
+  },
+  {
+   "id": "search-results",
+   "area": "state",
+   "title": "Search returns the wrong set",
+   "checks": 7
+  },
+  {
+   "id": "time-zone",
+   "area": "rules",
+   "title": "Appointments shift to another day",
+   "checks": 7
+  },
+  {
+   "id": "draft-recovery",
+   "area": "state",
+   "title": "An unfinished edit disappears or returns after sending",
+   "checks": 7
+  },
+  {
+   "id": "account-switch",
+   "area": "access",
+   "title": "The previous account is still on screen",
+   "checks": 7
+  },
+  {
+   "id": "permission-denied",
+   "area": "platform",
+   "title": "The app gets stuck after a permission changes",
+   "checks": 7
+  }
+ ],
+ "items": [
+  {
+   "id": "login-fails.1",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": false,
+   "text": "Sign-up and login pass the identifier through the same trim and lowercase function."
+  },
+  {
+   "id": "login-fails.2",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": false,
+   "text": "Login failures are told apart: wrong credentials, no network, and server error each get their own message."
+  },
+  {
+   "id": "login-fails.3",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": false,
+   "text": "The auth request has a timeout, and the loading state ends on every path."
+  },
+  {
+   "id": "login-fails.4",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": false,
+   "text": "Password fields allow paste and declare their type (`textContentType`, `autocomplete`, `autofillHints`) so password managers work."
+  },
+  {
+   "id": "login-fails.5",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": false,
+   "text": "Expiry dates of social-login secrets and certificates are written down somewhere a person will see."
+  },
+  {
+   "id": "login-fails.6",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": false,
+   "text": "The login provider's \"user cancelled\" result returns quietly to the login screen, with no error shown."
+  },
+  {
+   "id": "login-fails.7",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": false,
+   "text": "The email or username field turns off auto-capitalization and auto-correct."
+  },
+  {
+   "id": "login-fails.8",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": true,
+   "text": "A rate-limited or locked account gets its own message, different from wrong credentials."
+  },
+  {
+   "id": "login-fails.9",
+   "pattern": "login-fails",
+   "area": "access",
+   "minor": true,
+   "text": "The login button shows progress and cannot be tapped twice."
+  },
+  {
+   "id": "login-loop.1",
+   "pattern": "login-loop",
+   "area": "access",
+   "minor": false,
+   "text": "At login the token is stored first, then the signed-in state is updated, then navigation happens."
+  },
+  {
+   "id": "login-loop.2",
+   "pattern": "login-loop",
+   "area": "access",
+   "minor": false,
+   "text": "The callback handler for OAuth redirects and universal links, including the cold-start case."
+  },
+  {
+   "id": "login-loop.3",
+   "pattern": "login-loop",
+   "area": "access",
+   "minor": false,
+   "text": "Required steps after login (terms, profile) are tracked on the server, so a half-finished one resumes instead of restarting."
+  },
+  {
+   "id": "login-loop.4",
+   "pattern": "login-loop",
+   "area": "access",
+   "minor": false,
+   "text": "The auth callback (URL scheme or app link) is registered for every build variant and environment."
+  },
+  {
+   "id": "login-loop.5",
+   "pattern": "login-loop",
+   "area": "access",
+   "minor": false,
+   "text": "A failed step after login shows an error with a retry. It does not send the user back to sign-in silently."
+  },
+  {
+   "id": "login-loop.6",
+   "pattern": "login-loop",
+   "area": "access",
+   "minor": true,
+   "text": "Opening the login screen while already signed in moves the user forward."
+  },
+  {
+   "id": "logged-out.1",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": false,
+   "text": "Token refresh is single-flight: one refresh runs and other requests wait for it."
+  },
+  {
+   "id": "logged-out.2",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": false,
+   "text": "Sign-out happens only on a definite \"refresh token rejected\", not on timeouts or 5xx."
+  },
+  {
+   "id": "logged-out.3",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": false,
+   "text": "Tokens are kept in the platform's secure storage, and only sign-out and a confirmed rejection delete them."
+  },
+  {
+   "id": "logged-out.4",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": false,
+   "text": "Stored credentials survive an update from the previous released version."
+  },
+  {
+   "id": "logged-out.5",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": false,
+   "text": "A new token pair is saved before the old one is discarded, so a crash in between cannot lose both."
+  },
+  {
+   "id": "logged-out.6",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": false,
+   "text": "Expiry is decided by the server's answer, not by comparing the device clock alone."
+  },
+  {
+   "id": "logged-out.7",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": true,
+   "text": "The user's place (route, draft, cart) survives a forced re-login."
+  },
+  {
+   "id": "logged-out.8",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": true,
+   "text": "Signing out on one device leaves other devices signed in, unless the product says otherwise."
+  },
+  {
+   "id": "logged-out.9",
+   "pattern": "logged-out",
+   "area": "access",
+   "minor": false,
+   "text": "If the server accepts a just-used refresh token again for a grace period, that period is at least the client's refresh timeout times its attempts, and not many times longer."
+  },
+  {
+   "id": "verification-code.1",
+   "pattern": "verification-code",
+   "area": "access",
+   "minor": false,
+   "text": "Codes are stored and compared as strings."
+  },
+  {
+   "id": "verification-code.2",
+   "pattern": "verification-code",
+   "area": "access",
+   "minor": false,
+   "text": "The verification screen survives backgrounding and a cold restart."
+  },
+  {
+   "id": "verification-code.3",
+   "pattern": "verification-code",
+   "area": "access",
+   "minor": false,
+   "text": "Provider errors and rate limits reach the user as a message with a next step."
+  },
+  {
+   "id": "verification-code.4",
+   "pattern": "verification-code",
+   "area": "access",
+   "minor": false,
+   "text": "One-time-code autofill is declared (`oneTimeCode`, SMS Retriever / `autocomplete=\"one-time-code\"`)."
+  },
+  {
+   "id": "verification-code.5",
+   "pattern": "verification-code",
+   "area": "access",
+   "minor": false,
+   "text": "The server limits wrong attempts per code."
+  },
+  {
+   "id": "verification-code.6",
+   "pattern": "verification-code",
+   "area": "access",
+   "minor": false,
+   "text": "Resend has a visible countdown, and the server enforces the same interval."
+  },
+  {
+   "id": "verification-code.7",
+   "pattern": "verification-code",
+   "area": "access",
+   "minor": true,
+   "text": "The input accepts a pasted code with spaces, dashes, or full-width digits."
+  },
+  {
+   "id": "verification-code.8",
+   "pattern": "verification-code",
+   "area": "access",
+   "minor": true,
+   "text": "The screen says where the code was sent, partly masked."
+  },
+  {
+   "id": "password-reset.1",
+   "pattern": "password-reset",
+   "area": "access",
+   "minor": false,
+   "text": "The reset flow exists and works in production configuration, not only in development."
+  },
+  {
+   "id": "password-reset.2",
+   "pattern": "password-reset",
+   "area": "access",
+   "minor": false,
+   "text": "Password validation is one shared function for sign-up, reset, and change."
+  },
+  {
+   "id": "password-reset.3",
+   "pattern": "password-reset",
+   "area": "access",
+   "minor": false,
+   "text": "Reset tokens survive a link preview (confirm on a button press, not on page load)."
+  },
+  {
+   "id": "password-reset.4",
+   "pattern": "password-reset",
+   "area": "access",
+   "minor": false,
+   "text": "The reset request answers the same way for known and unknown addresses."
+  },
+  {
+   "id": "password-reset.5",
+   "pattern": "password-reset",
+   "area": "access",
+   "minor": false,
+   "text": "After a reset the user is signed in, or lands on login with the identifier filled in."
+  },
+  {
+   "id": "password-reset.6",
+   "pattern": "password-reset",
+   "area": "access",
+   "minor": true,
+   "text": "Reset messages go out through a transactional mail service with a verified sending domain."
+  },
+  {
+   "id": "signup-blocked.1",
+   "pattern": "signup-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "Account creation is one transaction, or safely repeatable."
+  },
+  {
+   "id": "signup-blocked.2",
+   "pattern": "signup-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "The duplicate-identifier branch leads somewhere useful."
+  },
+  {
+   "id": "signup-blocked.3",
+   "pattern": "signup-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "Error messages name the field and the rule."
+  },
+  {
+   "id": "signup-blocked.4",
+   "pattern": "signup-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "The server validates sign-up fields with the same rules as the client."
+  },
+  {
+   "id": "signup-blocked.5",
+   "pattern": "signup-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "A third-party sign-up that returns no email or no name still produces a usable account."
+  },
+  {
+   "id": "signup-blocked.6",
+   "pattern": "signup-blocked",
+   "area": "access",
+   "minor": true,
+   "text": "The form keeps what was typed when a server error comes back."
+  },
+  {
+   "id": "signup-blocked.7",
+   "pattern": "signup-blocked",
+   "area": "access",
+   "minor": true,
+   "text": "Password rules are visible before the first failed submit."
+  },
+  {
+   "id": "identity-check.1",
+   "pattern": "identity-check",
+   "area": "access",
+   "minor": false,
+   "text": "Every failure state shows a next step: retry, another document, contact."
+  },
+  {
+   "id": "identity-check.2",
+   "pattern": "identity-check",
+   "area": "access",
+   "minor": false,
+   "text": "Biometric failure falls back to password or PIN."
+  },
+  {
+   "id": "identity-check.3",
+   "pattern": "identity-check",
+   "area": "access",
+   "minor": false,
+   "text": "Key invalidation after biometric change is handled (`biometryCurrentSet` items, `KeyPermanentlyInvalidatedException`)."
+  },
+  {
+   "id": "identity-check.4",
+   "pattern": "identity-check",
+   "area": "access",
+   "minor": false,
+   "text": "The verification result reaches the app from the server. The app does not assume success because the vendor screen closed."
+  },
+  {
+   "id": "identity-check.5",
+   "pattern": "identity-check",
+   "area": "access",
+   "minor": true,
+   "text": "The camera permission text says what it is for."
+  },
+  {
+   "id": "identity-check.6",
+   "pattern": "identity-check",
+   "area": "access",
+   "minor": true,
+   "text": "A pending check shows its state and an expected wait."
+  },
+  {
+   "id": "account-blocked.1",
+   "pattern": "account-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "The server returns distinct statuses for suspended, restricted, and pending review, and the client has a screen for each."
+  },
+  {
+   "id": "account-blocked.2",
+   "pattern": "account-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "Support can be reached without signing in."
+  },
+  {
+   "id": "account-blocked.3",
+   "pattern": "account-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "The server checks account status on each request, so a blocked account cannot keep acting on cached tokens."
+  },
+  {
+   "id": "account-blocked.4",
+   "pattern": "account-blocked",
+   "area": "access",
+   "minor": false,
+   "text": "A restricted account can still read its data and delete the account."
+  },
+  {
+   "id": "account-blocked.5",
+   "pattern": "account-blocked",
+   "area": "access",
+   "minor": true,
+   "text": "The block screen shows a reference the user can quote to support."
+  },
+  {
+   "id": "forced-update-loop.1",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": false,
+   "text": "Version comparison is numeric, segment by segment."
+  },
+  {
+   "id": "forced-update-loop.2",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": false,
+   "text": "When the gate's request fails, the app opens normally."
+  },
+  {
+   "id": "forced-update-loop.3",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": false,
+   "text": "The gate knows the new build's minimum OS and does not block devices below it."
+  },
+  {
+   "id": "forced-update-loop.4",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": false,
+   "text": "The store link is built from the right app ID."
+  },
+  {
+   "id": "forced-update-loop.5",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": false,
+   "text": "The backend still answers the previous two or three app versions."
+  },
+  {
+   "id": "forced-update-loop.6",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": false,
+   "text": "The gate can be turned off remotely without shipping a build."
+  },
+  {
+   "id": "forced-update-loop.7",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": false,
+   "text": "Builds from test channels and store review are not blocked by the gate."
+  },
+  {
+   "id": "forced-update-loop.8",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": true,
+   "text": "The update screen has a retry control and a way to reach support."
+  },
+  {
+   "id": "forced-update-loop.9",
+   "pattern": "forced-update-loop",
+   "area": "updates",
+   "minor": true,
+   "text": "A dismissed optional update prompt stays dismissed for a set period."
+  },
+  {
+   "id": "broke-after-update.1",
+   "pattern": "broke-after-update",
+   "area": "updates",
+   "minor": false,
+   "text": "Every change to stored data has a migration, and a failed migration resets safely rather than crashing."
+  },
+  {
+   "id": "broke-after-update.2",
+   "pattern": "broke-after-update",
+   "area": "updates",
+   "minor": false,
+   "text": "Persisted data is decoded tolerantly: optional fields, defaults, a catch that discards unreadable cache."
+  },
+  {
+   "id": "broke-after-update.3",
+   "pattern": "broke-after-update",
+   "area": "updates",
+   "minor": false,
+   "text": "API changes are additive, or versioned."
+  },
+  {
+   "id": "broke-after-update.4",
+   "pattern": "broke-after-update",
+   "area": "updates",
+   "minor": false,
+   "text": "Crash reports carry the app version and build."
+  },
+  {
+   "id": "broke-after-update.5",
+   "pattern": "broke-after-update",
+   "area": "updates",
+   "minor": false,
+   "text": "A new feature can be switched off by remote configuration without a release."
+  },
+  {
+   "id": "broke-after-update.6",
+   "pattern": "broke-after-update",
+   "area": "updates",
+   "minor": false,
+   "text": "Local caches carry a version, and a mismatch clears them."
+  },
+  {
+   "id": "broke-after-update.7",
+   "pattern": "broke-after-update",
+   "area": "updates",
+   "minor": true,
+   "text": "Version and build number are bumped together and shown somewhere in the app."
+  },
+  {
+   "id": "broke-after-update.8",
+   "pattern": "broke-after-update",
+   "area": "updates",
+   "minor": true,
+   "text": "A changelog or release note is updated in the same change as the release."
+  },
+  {
+   "id": "device-compat.1",
+   "pattern": "device-compat",
+   "area": "updates",
+   "minor": false,
+   "text": "The minimum OS version is chosen from the versions real users run, and the reasoning is recorded."
+  },
+  {
+   "id": "device-compat.2",
+   "pattern": "device-compat",
+   "area": "updates",
+   "minor": false,
+   "text": "Layout uses safe areas and flexible sizes, not fixed pixel positions."
+  },
+  {
+   "id": "device-compat.3",
+   "pattern": "device-compat",
+   "area": "updates",
+   "minor": false,
+   "text": "Orientation settings match what was designed."
+  },
+  {
+   "id": "device-compat.4",
+   "pattern": "device-compat",
+   "area": "updates",
+   "minor": false,
+   "text": "Calls to APIs newer than the minimum OS are guarded."
+  },
+  {
+   "id": "device-compat.5",
+   "pattern": "device-compat",
+   "area": "updates",
+   "minor": false,
+   "text": "The smallest and largest supported screen sizes are covered by a test, a preview, or a written release check."
+  },
+  {
+   "id": "device-compat.6",
+   "pattern": "device-compat",
+   "area": "updates",
+   "minor": true,
+   "text": "Declared orientations and device families match what was designed."
+  },
+  {
+   "id": "device-compat.7",
+   "pattern": "device-compat",
+   "area": "updates",
+   "minor": true,
+   "text": "Deprecation warnings in the build output are tracked, not ignored."
+  },
+  {
+   "id": "wont-open.1",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": false,
+   "text": "Everything awaited before the first render has a timeout and a cached or default fallback."
+  },
+  {
+   "id": "wont-open.2",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": false,
+   "text": "Reading local data at launch is wrapped: unreadable data is discarded, not fatal."
+  },
+  {
+   "id": "wont-open.3",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": false,
+   "text": "SDK initialization does not block the first screen."
+  },
+  {
+   "id": "wont-open.4",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": false,
+   "text": "Certificate pinning has a backup pin and a tracked expiry date."
+  },
+  {
+   "id": "wont-open.5",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": false,
+   "text": "The first screen has an offline state."
+  },
+  {
+   "id": "wont-open.6",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": false,
+   "text": "Startup does not chain several network calls one after another before rendering."
+  },
+  {
+   "id": "wont-open.7",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": true,
+   "text": "A startup failure is reported with the step that failed."
+  },
+  {
+   "id": "wont-open.8",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": true,
+   "text": "No permission prompt appears before the first screen is visible."
+  },
+  {
+   "id": "wont-open.9",
+   "pattern": "wont-open",
+   "area": "stability",
+   "minor": false,
+   "text": "Startup imports are supplied by the application manifest, a linked workspace package or the runtime for the release target."
+  },
+  {
+   "id": "crash-freeze.1",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": false,
+   "text": "Every network call has a timeout, an error state, and a retry."
+  },
+  {
+   "id": "crash-freeze.2",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": false,
+   "text": "Lists are paginated or virtualized. Images are requested at display size."
+  },
+  {
+   "id": "crash-freeze.3",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": false,
+   "text": "Submit buttons disable while pending."
+  },
+  {
+   "id": "crash-freeze.4",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": false,
+   "text": "A global error handler or error boundary exists and reports."
+  },
+  {
+   "id": "crash-freeze.5",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": false,
+   "text": "State is restored or reloaded after returning from the background."
+  },
+  {
+   "id": "crash-freeze.6",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": false,
+   "text": "Response parsing tolerates missing and extra fields."
+  },
+  {
+   "id": "crash-freeze.7",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": false,
+   "text": "Work started by a screen is cancelled or ignored once the screen is gone."
+  },
+  {
+   "id": "crash-freeze.8",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": false,
+   "text": "Long operations show progress and can be cancelled."
+  },
+  {
+   "id": "crash-freeze.9",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": true,
+   "text": "Data from outside is not force-unwrapped, asserted non-null, or cast without a check."
+  },
+  {
+   "id": "crash-freeze.10",
+   "pattern": "crash-freeze",
+   "area": "stability",
+   "minor": true,
+   "text": "Images have a placeholder and a failed state."
+  },
+  {
+   "id": "slow-heavy.1",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": false,
+   "text": "A screen sends its independent requests in parallel, not one after another."
+  },
+  {
+   "id": "slow-heavy.2",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": false,
+   "text": "A cache layer exists (query cache, HTTP cache)."
+  },
+  {
+   "id": "slow-heavy.3",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": false,
+   "text": "Timers, listeners, and location updates stop when the screen or app goes away."
+  },
+  {
+   "id": "slow-heavy.4",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": false,
+   "text": "Location accuracy is no higher than the feature needs."
+  },
+  {
+   "id": "slow-heavy.5",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": false,
+   "text": "Search and filter inputs debounce their requests."
+  },
+  {
+   "id": "slow-heavy.6",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": false,
+   "text": "Images are requested close to display size, in a compressed modern format."
+  },
+  {
+   "id": "slow-heavy.7",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": true,
+   "text": "List rows do no heavy work on each scroll frame."
+  },
+  {
+   "id": "slow-heavy.8",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": true,
+   "text": "Debug logging and development tools are off in release builds."
+  },
+  {
+   "id": "slow-heavy.9",
+   "pattern": "slow-heavy",
+   "area": "stability",
+   "minor": true,
+   "text": "Bundle or binary size is tracked or checked in CI."
+  },
+  {
+   "id": "server-network.1",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "Retries use backoff with jitter. Writes that may be retried carry an idempotency key."
+  },
+  {
+   "id": "server-network.2",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "Error mapping separates device offline, server unreachable, server error, and maintenance."
+  },
+  {
+   "id": "server-network.3",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "The plan limits of the backend, database, and auth provider have been compared with expected traffic, and the numbers are written down."
+  },
+  {
+   "id": "server-network.4",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "Uptime monitoring and alerts exist. Domain and certificate expiry dates are tracked."
+  },
+  {
+   "id": "server-network.5",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "401, 403, 404, 429, and 5xx responses each have their own handling."
+  },
+  {
+   "id": "server-network.6",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "An identical request already in flight is reused, not sent again."
+  },
+  {
+   "id": "server-network.7",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "A rate-limit response makes the client wait before retrying."
+  },
+  {
+   "id": "server-network.8",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": true,
+   "text": "Being offline shows one banner, not a stream of error messages."
+  },
+  {
+   "id": "server-network.9",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": true,
+   "text": "API addresses and keys come from environment configuration, with no development address in release code."
+  },
+  {
+   "id": "server-network.10",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "Timeouts are defined once per kind of call (interactive, write, upload, startup), not as separate numbers at each call site."
+  },
+  {
+   "id": "server-network.11",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "Each timeout value has its basis written next to it or in the docs: the response time measured or estimated for the farthest region served, and the multiplier applied."
+  },
+  {
+   "id": "server-network.12",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": false,
+   "text": "The longest wait a user can face (timeout times attempts, plus backoff) is under 30 seconds for anything a person is waiting on."
+  },
+  {
+   "id": "server-network.13",
+   "pattern": "server-network",
+   "area": "stability",
+   "minor": true,
+   "text": "Request duration and timeouts are recorded (logs, analytics, or monitoring), so a timeout can be checked against real response times."
+  },
+  {
+   "id": "core-task-blocked.1",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": false,
+   "text": "An automated end-to-end test covers the main flow."
+  },
+  {
+   "id": "core-task-blocked.2",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": false,
+   "text": "Every disabled control says why."
+  },
+  {
+   "id": "core-task-blocked.3",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": false,
+   "text": "The flow keeps its progress through backgrounding and token refresh."
+  },
+  {
+   "id": "core-task-blocked.4",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": false,
+   "text": "Dates are stored in UTC with an explicit zone for display and rules."
+  },
+  {
+   "id": "core-task-blocked.5",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": false,
+   "text": "Server rejections reach the user as something they can act on."
+  },
+  {
+   "id": "core-task-blocked.6",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": false,
+   "text": "The main flow resumes where it was after the app is killed."
+  },
+  {
+   "id": "core-task-blocked.7",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": false,
+   "text": "Stock, seats, or slots are reserved on the server in one atomic step."
+  },
+  {
+   "id": "core-task-blocked.8",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": true,
+   "text": "Each step of the main flow is logged, so drop-off between steps is visible."
+  },
+  {
+   "id": "core-task-blocked.9",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": true,
+   "text": "The final confirmation is a registered screen that shows a reference the user can keep."
+  },
+  {
+   "id": "core-task-blocked.10",
+   "pattern": "core-task-blocked",
+   "area": "stability",
+   "minor": false,
+   "text": "A user can reach the primary action from a real entry screen with the necessary data, including on a brand-new account."
+  },
+  {
+   "id": "vague-not-working.1",
+   "pattern": "vague-not-working",
+   "area": "stability",
+   "minor": false,
+   "text": "A crash reporter is installed and receiving events from release builds."
+  },
+  {
+   "id": "vague-not-working.2",
+   "pattern": "vague-not-working",
+   "area": "stability",
+   "minor": false,
+   "text": "Handled errors are logged, not swallowed."
+  },
+  {
+   "id": "vague-not-working.3",
+   "pattern": "vague-not-working",
+   "area": "stability",
+   "minor": false,
+   "text": "Support requests carry version, OS, device, and the last error."
+  },
+  {
+   "id": "vague-not-working.4",
+   "pattern": "vague-not-working",
+   "area": "stability",
+   "minor": false,
+   "text": "Errors shown to users carry a short code or reference that support can look up."
+  },
+  {
+   "id": "vague-not-working.5",
+   "pattern": "vague-not-working",
+   "area": "stability",
+   "minor": false,
+   "text": "Error reports carry a user or device identifier, without personal data."
+  },
+  {
+   "id": "vague-not-working.6",
+   "pattern": "vague-not-working",
+   "area": "stability",
+   "minor": true,
+   "text": "The settings or about screen shows version and build number."
+  },
+  {
+   "id": "vague-not-working.7",
+   "pattern": "vague-not-working",
+   "area": "stability",
+   "minor": true,
+   "text": "Source maps or symbol files are uploaded, so crash reports are readable."
+  },
+  {
+   "id": "payment-fails.1",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": false,
+   "text": "Each gateway result code maps to a specific outcome."
+  },
+  {
+   "id": "payment-fails.2",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": false,
+   "text": "After external authentication the app comes back to the payment through a return URL or deep link, including when the app was killed meanwhile."
+  },
+  {
+   "id": "payment-fails.3",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": false,
+   "text": "One idempotency key per order, so a retry cannot charge twice."
+  },
+  {
+   "id": "payment-fails.4",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": false,
+   "text": "The pay button disables while a payment is pending."
+  },
+  {
+   "id": "payment-fails.5",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": false,
+   "text": "Keys and secrets are set for each environment."
+  },
+  {
+   "id": "payment-fails.6",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": false,
+   "text": "Amount and currency come from the server's order, not from a value computed on the device."
+  },
+  {
+   "id": "payment-fails.7",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": false,
+   "text": "A cancelled payment returns quietly, with no error message."
+  },
+  {
+   "id": "payment-fails.8",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": false,
+   "text": "Test-mode keys cannot ship in a release build: a build-time check or separate configuration prevents it."
+  },
+  {
+   "id": "payment-fails.9",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": true,
+   "text": "The amount and what is being bought are stated next to the pay button."
+  },
+  {
+   "id": "payment-fails.10",
+   "pattern": "payment-fails",
+   "area": "money",
+   "minor": true,
+   "text": "Card and address fields declare autofill hints."
+  },
+  {
+   "id": "paid-not-delivered.1",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": false,
+   "text": "A webhook handler that verifies the signature, is safe to receive twice, and is retried on failure."
+  },
+  {
+   "id": "paid-not-delivered.2",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": false,
+   "text": "Orders move through explicit states (pending, paid, fulfilled, failed, refunded), enforced in one place."
+  },
+  {
+   "id": "paid-not-delivered.3",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": false,
+   "text": "Server-side receipt validation or store server notifications for in-app purchases."
+  },
+  {
+   "id": "paid-not-delivered.4",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": false,
+   "text": "A restore-purchases control. Entitlement refreshes when the app opens."
+  },
+  {
+   "id": "paid-not-delivered.5",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": false,
+   "text": "Balance changes happen in one database transaction with their ledger entry."
+  },
+  {
+   "id": "paid-not-delivered.6",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": false,
+   "text": "Double charges belong here too: one idempotency key per order and a pay button that disables while pending (see `payment-fails`)."
+  },
+  {
+   "id": "paid-not-delivered.7",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": false,
+   "text": "A paid order with no fulfilment after a set time raises an alert."
+  },
+  {
+   "id": "paid-not-delivered.8",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": false,
+   "text": "Refunds go through the payment provider and are recorded in the same order states."
+  },
+  {
+   "id": "paid-not-delivered.9",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": true,
+   "text": "The order screen shows payment state and fulfilment state separately."
+  },
+  {
+   "id": "paid-not-delivered.10",
+   "pattern": "paid-not-delivered",
+   "area": "money",
+   "minor": true,
+   "text": "Receipts are sent by the server, not triggered by the app."
+  },
+  {
+   "id": "rewards-coupons.1",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": false,
+   "text": "No price or discount arithmetic on the client that the server does not repeat."
+  },
+  {
+   "id": "rewards-coupons.2",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": false,
+   "text": "Rejection reasons from the server reach the user."
+  },
+  {
+   "id": "rewards-coupons.3",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": false,
+   "text": "Points are an append-only ledger of transactions, not one editable number."
+  },
+  {
+   "id": "rewards-coupons.4",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": false,
+   "text": "A reversal path exists for cancel and refund."
+  },
+  {
+   "id": "rewards-coupons.5",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": false,
+   "text": "Codes are trimmed and case-normalized. The barcode screen works offline."
+  },
+  {
+   "id": "rewards-coupons.6",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": false,
+   "text": "Two simultaneous requests cannot use the same single-use coupon."
+  },
+  {
+   "id": "rewards-coupons.7",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": false,
+   "text": "Every point and coupon change records the order that caused it."
+  },
+  {
+   "id": "rewards-coupons.8",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": true,
+   "text": "The discount line names the coupon and the amount it took off."
+  },
+  {
+   "id": "rewards-coupons.9",
+   "pattern": "rewards-coupons",
+   "area": "money",
+   "minor": true,
+   "text": "Used and expired coupons stay visible in the user's list, marked as such."
+  },
+  {
+   "id": "cancel-refund.1",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": false,
+   "text": "A cancel action per state, and a reason shown when it is unavailable."
+  },
+  {
+   "id": "cancel-refund.2",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": false,
+   "text": "The order screen shows refund status and expected timing."
+  },
+  {
+   "id": "cancel-refund.3",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": false,
+   "text": "Settings has an account deletion entry that completes without contacting support."
+  },
+  {
+   "id": "cancel-refund.4",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": false,
+   "text": "A link to manage the store subscription."
+  },
+  {
+   "id": "cancel-refund.5",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": false,
+   "text": "Deleting an account also removes or anonymizes its content, files, and push registration, as the policy states."
+  },
+  {
+   "id": "cancel-refund.6",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": false,
+   "text": "Cancelling states what will happen before the user confirms."
+  },
+  {
+   "id": "cancel-refund.7",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": true,
+   "text": "Cancel and delete are reachable from settings in three taps or fewer."
+  },
+  {
+   "id": "cancel-refund.8",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": true,
+   "text": "A subscription shows its next charge date and price where it can be cancelled."
+  },
+  {
+   "id": "cancel-refund.9",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": false,
+   "text": "Deleting an account also disconnects the app at each login provider it used (revoking or unlinking the provider's tokens), not only in the app's own database."
+  },
+  {
+   "id": "cancel-refund.10",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": false,
+   "text": "Whatever the provider needs for that disconnect (a refresh token, an access token, or a server key) is kept from sign-in and is still usable when the account is deleted."
+  },
+  {
+   "id": "cancel-refund.11",
+   "pattern": "cancel-refund",
+   "area": "money",
+   "minor": true,
+   "text": "A provider's own \"user removed this app\" or \"account deleted\" notice is received and handled on the server."
+  },
+  {
+   "id": "data-lost.1",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": false,
+   "text": "Each user-created item is written to durable storage (documents or the server), never only to a cache directory or memory."
+  },
+  {
+   "id": "data-lost.2",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": false,
+   "text": "A failed save is visible and retried, not dropped."
+  },
+  {
+   "id": "data-lost.3",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": false,
+   "text": "Form drafts persist on change and are restored on return."
+  },
+  {
+   "id": "data-lost.4",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": false,
+   "text": "Local data is keyed by user."
+  },
+  {
+   "id": "data-lost.5",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": false,
+   "text": "Sync compares versions or timestamps before overwriting."
+  },
+  {
+   "id": "data-lost.6",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": false,
+   "text": "Destructive actions confirm and name what will be lost."
+  },
+  {
+   "id": "data-lost.7",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": false,
+   "text": "Sign-out warns when there are local changes that have not reached the server."
+  },
+  {
+   "id": "data-lost.8",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": true,
+   "text": "Deleted items are recoverable for a period, where the product allows."
+  },
+  {
+   "id": "data-lost.9",
+   "pattern": "data-lost",
+   "area": "data",
+   "minor": true,
+   "text": "Autosave shows when the last save happened."
+  },
+  {
+   "id": "stale-wrong-data.1",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": false,
+   "text": "Refetch when the app comes to the foreground and after each mutation."
+  },
+  {
+   "id": "stale-wrong-data.2",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": false,
+   "text": "Cache lifetimes. Personal API responses are not cached by shared caches."
+  },
+  {
+   "id": "stale-wrong-data.3",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": false,
+   "text": "A live connection resyncs after reconnecting."
+  },
+  {
+   "id": "stale-wrong-data.4",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": false,
+   "text": "Timestamps are stored in UTC and converted for display."
+  },
+  {
+   "id": "stale-wrong-data.5",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": false,
+   "text": "Estimates are shown as estimates, with a range."
+  },
+  {
+   "id": "stale-wrong-data.6",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": false,
+   "text": "An optimistic update is rolled back visibly when the server rejects it."
+  },
+  {
+   "id": "stale-wrong-data.7",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": false,
+   "text": "Lists use stable ids as keys, so a refresh cannot show one item's content in another row."
+  },
+  {
+   "id": "stale-wrong-data.8",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": false,
+   "text": "Paging copes with items added or removed between pages."
+  },
+  {
+   "id": "stale-wrong-data.9",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": true,
+   "text": "Counts and badges come from the same source as the lists they describe."
+  },
+  {
+   "id": "stale-wrong-data.10",
+   "pattern": "stale-wrong-data",
+   "area": "data",
+   "minor": true,
+   "text": "Relative times (\"5 minutes ago\") update while the screen stays open."
+  },
+  {
+   "id": "location-address.1",
+   "pattern": "location-address",
+   "area": "data",
+   "minor": false,
+   "text": "The user can edit an autofilled address and move the pin, and both are saved together."
+  },
+  {
+   "id": "location-address.2",
+   "pattern": "location-address",
+   "area": "data",
+   "minor": false,
+   "text": "Denied and approximate permission states have their own handling."
+  },
+  {
+   "id": "location-address.3",
+   "pattern": "location-address",
+   "area": "data",
+   "minor": false,
+   "text": "\"Nearby\" sorts by a fresh location."
+  },
+  {
+   "id": "location-address.4",
+   "pattern": "location-address",
+   "area": "data",
+   "minor": false,
+   "text": "The delivery-area check runs on the server."
+  },
+  {
+   "id": "location-address.5",
+   "pattern": "location-address",
+   "area": "data",
+   "minor": false,
+   "text": "Location is requested when the feature is used, and there is a path forward when it is refused."
+  },
+  {
+   "id": "location-address.6",
+   "pattern": "location-address",
+   "area": "data",
+   "minor": false,
+   "text": "A stored address keeps the user's own text next to any normalized form."
+  },
+  {
+   "id": "location-address.7",
+   "pattern": "location-address",
+   "area": "data",
+   "minor": true,
+   "text": "Distances and units follow the user's locale."
+  },
+  {
+   "id": "location-address.8",
+   "pattern": "location-address",
+   "area": "data",
+   "minor": true,
+   "text": "The permission text names the feature it is for."
+  },
+  {
+   "id": "notifications.1",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": false,
+   "text": "Token registration on each launch and on token refresh, stored per device."
+  },
+  {
+   "id": "notifications.2",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": false,
+   "text": "The push token is removed from the server at sign-out."
+  },
+  {
+   "id": "notifications.3",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": false,
+   "text": "An idempotency key on sends."
+  },
+  {
+   "id": "notifications.4",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": false,
+   "text": "The tap handler loads its content from a cold start."
+  },
+  {
+   "id": "notifications.5",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": false,
+   "text": "Notification categories have separate switches, and the badge count resets when items are read."
+  },
+  {
+   "id": "notifications.6",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": false,
+   "text": "Opening a notification about something deleted or no longer accessible leads to a sensible screen."
+  },
+  {
+   "id": "notifications.7",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": false,
+   "text": "Marketing notifications check consent on the server before sending."
+  },
+  {
+   "id": "notifications.8",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": true,
+   "text": "Scheduled notifications respect the user's time zone and quiet hours."
+  },
+  {
+   "id": "notifications.9",
+   "pattern": "notifications",
+   "area": "data",
+   "minor": true,
+   "text": "The app's own explanation comes before the system permission prompt."
+  },
+  {
+   "id": "redesign-regression.1",
+   "pattern": "redesign-regression",
+   "area": "interface",
+   "minor": false,
+   "text": "A planned redesign comes with a list of the screens and actions that disappear or move."
+  },
+  {
+   "id": "redesign-regression.2",
+   "pattern": "redesign-regression",
+   "area": "interface",
+   "minor": false,
+   "text": "Usage events exist for the features being changed."
+  },
+  {
+   "id": "redesign-regression.3",
+   "pattern": "redesign-regression",
+   "area": "interface",
+   "minor": false,
+   "text": "A flag can restore the previous behaviour."
+  },
+  {
+   "id": "redesign-regression.4",
+   "pattern": "redesign-regression",
+   "area": "interface",
+   "minor": false,
+   "text": "The previous flow stays reachable behind a flag during the rollout."
+  },
+  {
+   "id": "redesign-regression.5",
+   "pattern": "redesign-regression",
+   "area": "interface",
+   "minor": true,
+   "text": "Saved preferences from the old design (sort order, default tab) are migrated."
+  },
+  {
+   "id": "redesign-regression.6",
+   "pattern": "redesign-regression",
+   "area": "interface",
+   "minor": true,
+   "text": "Shortcuts and links to moved screens still resolve."
+  },
+  {
+   "id": "confusing-ui.1",
+   "pattern": "confusing-ui",
+   "area": "interface",
+   "minor": false,
+   "text": "The same concept uses the same label everywhere."
+  },
+  {
+   "id": "confusing-ui.2",
+   "pattern": "confusing-ui",
+   "area": "interface",
+   "minor": false,
+   "text": "Destructive and paid actions confirm, or can be undone."
+  },
+  {
+   "id": "confusing-ui.3",
+   "pattern": "confusing-ui",
+   "area": "interface",
+   "minor": false,
+   "text": "A summary of what, where, and how much appears before payment."
+  },
+  {
+   "id": "confusing-ui.4",
+   "pattern": "confusing-ui",
+   "area": "interface",
+   "minor": false,
+   "text": "Empty states say what to do next."
+  },
+  {
+   "id": "confusing-ui.5",
+   "pattern": "confusing-ui",
+   "area": "interface",
+   "minor": false,
+   "text": "Disabled controls say why they are disabled."
+  },
+  {
+   "id": "confusing-ui.6",
+   "pattern": "confusing-ui",
+   "area": "interface",
+   "minor": false,
+   "text": "Primary and destructive actions look different and are not placed side by side without separation."
+  },
+  {
+   "id": "confusing-ui.7",
+   "pattern": "confusing-ui",
+   "area": "interface",
+   "minor": true,
+   "text": "Buttons are labelled with what they do (\"Delete review\"), not \"OK\"."
+  },
+  {
+   "id": "confusing-ui.8",
+   "pattern": "confusing-ui",
+   "area": "interface",
+   "minor": true,
+   "text": "Icons without text have a label for assistive technology, and a tooltip on the web."
+  },
+  {
+   "id": "layout-input.1",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": false,
+   "text": "Every form screen scrolls and avoids the keyboard."
+  },
+  {
+   "id": "layout-input.2",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": false,
+   "text": "No paste prevention on inputs. Inputs declare type, keyboard, and autofill hints."
+  },
+  {
+   "id": "layout-input.3",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": false,
+   "text": "Icon-only buttons have labels."
+  },
+  {
+   "id": "layout-input.4",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": false,
+   "text": "Dates of birth can be typed."
+  },
+  {
+   "id": "layout-input.5",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": false,
+   "text": "Overlays can be dismissed and do not cover primary actions."
+  },
+  {
+   "id": "layout-input.6",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": false,
+   "text": "Text fields set the keyboard type and the return-key action that fit their content."
+  },
+  {
+   "id": "layout-input.7",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": false,
+   "text": "Fixed-height containers do not hold user-written or translated text."
+  },
+  {
+   "id": "layout-input.8",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": true,
+   "text": "Long words, names, and numbers wrap or end in an ellipsis instead of overflowing."
+  },
+  {
+   "id": "layout-input.9",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": true,
+   "text": "Forms move focus to the next field and can be submitted from the keyboard."
+  },
+  {
+   "id": "layout-input.10",
+   "pattern": "layout-input",
+   "area": "interface",
+   "minor": true,
+   "text": "Pull-to-refresh, swipe actions, and system gestures do not fight each other."
+  },
+  {
+   "id": "ads-interruptions.1",
+   "pattern": "ads-interruptions",
+   "area": "interface",
+   "minor": false,
+   "text": "The ad call has a timeout, and the flow continues on failure or no fill."
+  },
+  {
+   "id": "ads-interruptions.2",
+   "pattern": "ads-interruptions",
+   "area": "interface",
+   "minor": false,
+   "text": "Entitlement is checked before any ad request."
+  },
+  {
+   "id": "ads-interruptions.3",
+   "pattern": "ads-interruptions",
+   "area": "interface",
+   "minor": false,
+   "text": "Prompt state (last shown, times shown, declined) is stored."
+  },
+  {
+   "id": "ads-interruptions.4",
+   "pattern": "ads-interruptions",
+   "area": "interface",
+   "minor": false,
+   "text": "A close control is always present."
+  },
+  {
+   "id": "ads-interruptions.5",
+   "pattern": "ads-interruptions",
+   "area": "interface",
+   "minor": false,
+   "text": "Consent and tracking prompts appear once, and the answer is stored."
+  },
+  {
+   "id": "ads-interruptions.6",
+   "pattern": "ads-interruptions",
+   "area": "interface",
+   "minor": true,
+   "text": "Promotional banners can be dismissed and stay dismissed."
+  },
+  {
+   "id": "ads-interruptions.7",
+   "pattern": "ads-interruptions",
+   "area": "interface",
+   "minor": true,
+   "text": "No interstitial appears during the first session."
+  },
+  {
+   "id": "links-navigation.1",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": false,
+   "text": "The paths in the app-link association files match the routes the app handles."
+  },
+  {
+   "id": "links-navigation.2",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": false,
+   "text": "The link handler waits until the app is ready and the user is signed in, then routes."
+  },
+  {
+   "id": "links-navigation.3",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": false,
+   "text": "A detail screen returns to wherever it was opened from. It does not assume one parent."
+  },
+  {
+   "id": "links-navigation.4",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": false,
+   "text": "Lists restore position and filters on return."
+  },
+  {
+   "id": "links-navigation.5",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": false,
+   "text": "A screen opened by a link waits for its data, and works when the app was not running."
+  },
+  {
+   "id": "links-navigation.6",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": false,
+   "text": "The not-found screen offers a way forward."
+  },
+  {
+   "id": "links-navigation.7",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": false,
+   "text": "A route opened while signed out comes back to that route after sign-in."
+  },
+  {
+   "id": "links-navigation.8",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": false,
+   "text": "Every route can be built from its path and parameters alone, without state held in memory by the previous screen."
+  },
+  {
+   "id": "links-navigation.9",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": true,
+   "text": "The page or screen title reflects the item being shown."
+  },
+  {
+   "id": "links-navigation.10",
+   "pattern": "links-navigation",
+   "area": "interface",
+   "minor": true,
+   "text": "External links open in the system browser or an in-app browser by one stated rule."
+  },
+  {
+   "id": "bars-wrong-screen.1",
+   "pattern": "bars-wrong-screen",
+   "area": "interface",
+   "minor": false,
+   "text": "Detail and compose routes are registered above the tab container, not inside it, wherever the bar should be hidden. Frameworks name this differently (a root stack that contains the tabs, a route outside the shell, a \"hide bottom bar when pushed\" flag), so confirm the mechanism in the framework's documentation."
+  },
+  {
+   "id": "bars-wrong-screen.2",
+   "pattern": "bars-wrong-screen",
+   "area": "interface",
+   "minor": false,
+   "text": "The bar is not hidden by per-screen show and hide calls. Where it is, each hide has a matching restore."
+  },
+  {
+   "id": "bars-wrong-screen.3",
+   "pattern": "bars-wrong-screen",
+   "area": "interface",
+   "minor": false,
+   "text": "Lists and forms add bottom padding for the bar and the safe area."
+  },
+  {
+   "id": "bars-wrong-screen.4",
+   "pattern": "bars-wrong-screen",
+   "area": "interface",
+   "minor": false,
+   "text": "With the keyboard open, the bar and any floating button neither cover the form nor hide a control the user needs."
+  },
+  {
+   "id": "bars-wrong-screen.5",
+   "pattern": "bars-wrong-screen",
+   "area": "interface",
+   "minor": false,
+   "text": "Modals and full-screen flows are presented above the tab container."
+  },
+  {
+   "id": "bars-wrong-screen.6",
+   "pattern": "bars-wrong-screen",
+   "area": "interface",
+   "minor": false,
+   "text": "Badge counts on the bar come from live data and clear when read."
+  },
+  {
+   "id": "bars-wrong-screen.7",
+   "pattern": "bars-wrong-screen",
+   "area": "interface",
+   "minor": true,
+   "text": "The selected tab is restored after returning from a pushed or modal screen."
+  },
+  {
+   "id": "bars-wrong-screen.8",
+   "pattern": "bars-wrong-screen",
+   "area": "interface",
+   "minor": true,
+   "text": "Tapping the active tab scrolls to top or returns to that tab's first screen, by one stated rule."
+  },
+  {
+   "id": "device-connection.1",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": false,
+   "text": "Bluetooth, local network, and location permissions are requested with explanations, and a refusal has a path forward."
+  },
+  {
+   "id": "device-connection.2",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": false,
+   "text": "Commands time out and resolve to a confirmed state, not an optimistic one."
+  },
+  {
+   "id": "device-connection.3",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": false,
+   "text": "Device state carries a \"last seen\" time and the screen shows it."
+  },
+  {
+   "id": "device-connection.4",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": false,
+   "text": "Reconnection uses backoff."
+  },
+  {
+   "id": "device-connection.5",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": false,
+   "text": "A firmware version check with a clear message when the app is too new or too old."
+  },
+  {
+   "id": "device-connection.6",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": false,
+   "text": "Pairing can be retried from the failed step without starting over."
+  },
+  {
+   "id": "device-connection.7",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": false,
+   "text": "Automatic reconnection backs off and stops when the user disconnected on purpose."
+  },
+  {
+   "id": "device-connection.8",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": true,
+   "text": "Each permission is explained before the system prompt."
+  },
+  {
+   "id": "device-connection.9",
+   "pattern": "device-connection",
+   "area": "connected",
+   "minor": true,
+   "text": "The connected device's name and model are shown."
+  },
+  {
+   "id": "media-playback.1",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": false,
+   "text": "Background audio is declared and the audio session is configured for it."
+  },
+  {
+   "id": "media-playback.2",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": false,
+   "text": "Interruptions and audio-route changes (a call, headphones unplugged) are handled."
+  },
+  {
+   "id": "media-playback.3",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": false,
+   "text": "Download location is persistent storage. Licenses renew before expiry."
+  },
+  {
+   "id": "media-playback.4",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": false,
+   "text": "Playback resumes after switching between Wi-Fi and mobile data."
+  },
+  {
+   "id": "media-playback.5",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": false,
+   "text": "Playback errors are reported with network and bitrate context."
+  },
+  {
+   "id": "media-playback.6",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": false,
+   "text": "Playback position is saved periodically and on pause."
+  },
+  {
+   "id": "media-playback.7",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": false,
+   "text": "Only one player is active at a time."
+  },
+  {
+   "id": "media-playback.8",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": true,
+   "text": "Lock-screen and headset controls are wired to the player."
+  },
+  {
+   "id": "media-playback.9",
+   "pattern": "media-playback",
+   "area": "connected",
+   "minor": true,
+   "text": "Buffering looks different from paused."
+  },
+  {
+   "id": "service-ops.1",
+   "pattern": "service-ops",
+   "area": "beyond",
+   "minor": false,
+   "text": "The order screen has a \"something is wrong\" entry for every state."
+  },
+  {
+   "id": "service-ops.2",
+   "pattern": "service-ops",
+   "area": "beyond",
+   "minor": false,
+   "text": "A cancellation or delay triggers a notification that says why."
+  },
+  {
+   "id": "service-ops.3",
+   "pattern": "service-ops",
+   "area": "beyond",
+   "minor": false,
+   "text": "Refund or credit status is visible on the order."
+  },
+  {
+   "id": "service-ops.4",
+   "pattern": "service-ops",
+   "area": "beyond",
+   "minor": false,
+   "text": "\"Delivered\" requires evidence (photo, code, signature)."
+  },
+  {
+   "id": "service-ops.5",
+   "pattern": "service-ops",
+   "area": "beyond",
+   "minor": false,
+   "text": "Arrival estimates are a range and update."
+  },
+  {
+   "id": "service-ops.6",
+   "pattern": "service-ops",
+   "area": "beyond",
+   "minor": false,
+   "text": "Each status shown to users maps to a state the operations side actually sets."
+  },
+  {
+   "id": "service-ops.7",
+   "pattern": "service-ops",
+   "area": "beyond",
+   "minor": true,
+   "text": "The order or request screen shows a timeline with times."
+  },
+  {
+   "id": "service-ops.8",
+   "pattern": "service-ops",
+   "area": "beyond",
+   "minor": true,
+   "text": "The provider's or venue's contact details are on the order screen."
+  },
+  {
+   "id": "support-unreachable.1",
+   "pattern": "support-unreachable",
+   "area": "beyond",
+   "minor": false,
+   "text": "The login screen and error screens have a support entry."
+  },
+  {
+   "id": "support-unreachable.2",
+   "pattern": "support-unreachable",
+   "area": "beyond",
+   "minor": false,
+   "text": "The contact form works in production and someone receives it."
+  },
+  {
+   "id": "support-unreachable.3",
+   "pattern": "support-unreachable",
+   "area": "beyond",
+   "minor": false,
+   "text": "The support URL in the store listing is live."
+  },
+  {
+   "id": "support-unreachable.4",
+   "pattern": "support-unreachable",
+   "area": "beyond",
+   "minor": false,
+   "text": "A bug or problem can be reported from inside the app, with a screenshot."
+  },
+  {
+   "id": "support-unreachable.5",
+   "pattern": "support-unreachable",
+   "area": "beyond",
+   "minor": true,
+   "text": "A support request gives the user a reference, on screen or by email."
+  },
+  {
+   "id": "support-unreachable.6",
+   "pattern": "support-unreachable",
+   "area": "beyond",
+   "minor": true,
+   "text": "The help page is reachable without signing in."
+  },
+  {
+   "id": "scroll-state-lost.1",
+   "pattern": "scroll-state-lost",
+   "area": "state",
+   "minor": false,
+   "text": "List updates are applied as changes to existing rows (stable keys or ids), not as a full replacement."
+  },
+  {
+   "id": "scroll-state-lost.2",
+   "pattern": "scroll-state-lost",
+   "area": "state",
+   "minor": false,
+   "text": "Scroll position and filter state live outside the screen component, or are saved and restored."
+  },
+  {
+   "id": "scroll-state-lost.3",
+   "pattern": "scroll-state-lost",
+   "area": "state",
+   "minor": false,
+   "text": "Background refresh does not reset a screen the user is interacting with."
+  },
+  {
+   "id": "scroll-state-lost.4",
+   "pattern": "scroll-state-lost",
+   "area": "state",
+   "minor": false,
+   "text": "State survives rotation and process death."
+  },
+  {
+   "id": "scroll-state-lost.5",
+   "pattern": "scroll-state-lost",
+   "area": "state",
+   "minor": false,
+   "text": "Returning to an endless list restores the pages that were loaded, not only the scroll offset."
+  },
+  {
+   "id": "scroll-state-lost.6",
+   "pattern": "scroll-state-lost",
+   "area": "state",
+   "minor": true,
+   "text": "Each tab remembers its own scroll position."
+  },
+  {
+   "id": "scroll-state-lost.7",
+   "pattern": "scroll-state-lost",
+   "area": "state",
+   "minor": true,
+   "text": "Long lists offer a way back to the top or to new items."
+  },
+  {
+   "id": "duplicate-actions.1",
+   "pattern": "duplicate-actions",
+   "area": "state",
+   "minor": false,
+   "text": "Submit controls disable while pending."
+  },
+  {
+   "id": "duplicate-actions.2",
+   "pattern": "duplicate-actions",
+   "area": "state",
+   "minor": false,
+   "text": "Create requests include an idempotency key or client-generated id."
+  },
+  {
+   "id": "duplicate-actions.3",
+   "pattern": "duplicate-actions",
+   "area": "state",
+   "minor": false,
+   "text": "Merging pages or sync results dedupes on that key."
+  },
+  {
+   "id": "duplicate-actions.4",
+   "pattern": "duplicate-actions",
+   "area": "state",
+   "minor": false,
+   "text": "Device registration updates an existing record."
+  },
+  {
+   "id": "duplicate-actions.5",
+   "pattern": "duplicate-actions",
+   "area": "state",
+   "minor": false,
+   "text": "Unique constraints in the database back up the guards in the client."
+  },
+  {
+   "id": "duplicate-actions.6",
+   "pattern": "duplicate-actions",
+   "area": "state",
+   "minor": false,
+   "text": "Webhooks and background jobs give the same result when they run twice."
+  },
+  {
+   "id": "duplicate-actions.7",
+   "pattern": "duplicate-actions",
+   "area": "state",
+   "minor": true,
+   "text": "Analytics and log events fire once per action."
+  },
+  {
+   "id": "duplicate-actions.8",
+   "pattern": "duplicate-actions",
+   "area": "state",
+   "minor": true,
+   "text": "One event produces one push or email, deduplicated by event id."
+  },
+  {
+   "id": "i18n-rtl-ime.1",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": false,
+   "text": "No user-facing string literals in components."
+  },
+  {
+   "id": "i18n-rtl-ime.2",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": false,
+   "text": "Layout uses start and end. Text containers grow or wrap."
+  },
+  {
+   "id": "i18n-rtl-ime.3",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": false,
+   "text": "Plurals and dates use the platform's localization APIs."
+  },
+  {
+   "id": "i18n-rtl-ime.4",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": false,
+   "text": "Input handlers check composition state before treating Enter as submit."
+  },
+  {
+   "id": "i18n-rtl-ime.5",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": false,
+   "text": "Search normalizes case and accents for the languages you ship."
+  },
+  {
+   "id": "i18n-rtl-ime.6",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": false,
+   "text": "The language list matches the translation files that exist, and a missing key falls back to a default language."
+  },
+  {
+   "id": "i18n-rtl-ime.7",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": false,
+   "text": "Currency and time zone are explicit, not inferred from the device language."
+  },
+  {
+   "id": "i18n-rtl-ime.8",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": true,
+   "text": "Fonts cover every script the app ships in."
+  },
+  {
+   "id": "i18n-rtl-ime.9",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": true,
+   "text": "Names are not forced into first and last, or the order follows the locale."
+  },
+  {
+   "id": "i18n-rtl-ime.10",
+   "pattern": "i18n-rtl-ime",
+   "area": "platform",
+   "minor": true,
+   "text": "Server error messages reach the user in their language."
+  },
+  {
+   "id": "dark-mode.1",
+   "pattern": "dark-mode",
+   "area": "platform",
+   "minor": false,
+   "text": "No literal colors outside the token file."
+  },
+  {
+   "id": "dark-mode.2",
+   "pattern": "dark-mode",
+   "area": "platform",
+   "minor": false,
+   "text": "Status bar and navigation bar follow the theme."
+  },
+  {
+   "id": "dark-mode.3",
+   "pattern": "dark-mode",
+   "area": "platform",
+   "minor": false,
+   "text": "Icons and images have a dark variant or are tinted."
+  },
+  {
+   "id": "dark-mode.4",
+   "pattern": "dark-mode",
+   "area": "platform",
+   "minor": false,
+   "text": "The app reacts to a theme change while running."
+  },
+  {
+   "id": "dark-mode.5",
+   "pattern": "dark-mode",
+   "area": "platform",
+   "minor": false,
+   "text": "Text and background token pairs meet the minimum contrast in both themes."
+  },
+  {
+   "id": "dark-mode.6",
+   "pattern": "dark-mode",
+   "area": "platform",
+   "minor": true,
+   "text": "Shadows, borders, and dividers have dark-theme values."
+  },
+  {
+   "id": "dark-mode.7",
+   "pattern": "dark-mode",
+   "area": "platform",
+   "minor": true,
+   "text": "Charts, maps, and embedded web content follow the theme."
+  },
+  {
+   "id": "dark-mode.8",
+   "pattern": "dark-mode",
+   "area": "platform",
+   "minor": true,
+   "text": "The launch screen matches the theme."
+  },
+  {
+   "id": "accessibility.1",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": false,
+   "text": "Every icon-only control has a label."
+  },
+  {
+   "id": "accessibility.2",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": false,
+   "text": "Custom controls expose their role and state."
+  },
+  {
+   "id": "accessibility.3",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": false,
+   "text": "Text uses scalable units and containers that grow."
+  },
+  {
+   "id": "accessibility.4",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": false,
+   "text": "Touch targets meet the platform's minimum size."
+  },
+  {
+   "id": "accessibility.5",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": false,
+   "text": "Errors and status messages are announced."
+  },
+  {
+   "id": "accessibility.6",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": false,
+   "text": "Form fields have visible labels, not only placeholders."
+  },
+  {
+   "id": "accessibility.7",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": false,
+   "text": "Meaningful images have alternative text, and decorative ones are hidden from assistive technology."
+  },
+  {
+   "id": "accessibility.8",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": true,
+   "text": "Color is never the only signal for error, selection, or required."
+  },
+  {
+   "id": "accessibility.9",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": true,
+   "text": "Animations respect the reduced-motion setting."
+  },
+  {
+   "id": "accessibility.10",
+   "pattern": "accessibility",
+   "area": "platform",
+   "minor": true,
+   "text": "Headings and landmarks are marked up."
+  },
+  {
+   "id": "upload-download.1",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": false,
+   "text": "Uploads use the platform's background transfer facility and survive the app being suspended."
+  },
+  {
+   "id": "upload-download.2",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": false,
+   "text": "A failed item stays in a visible queue with a retry."
+  },
+  {
+   "id": "upload-download.3",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": false,
+   "text": "File name, type, dates, and size after upload match the source, or the change is deliberate."
+  },
+  {
+   "id": "upload-download.4",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": false,
+   "text": "Temporary files are removed on success and on failure."
+  },
+  {
+   "id": "upload-download.5",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": false,
+   "text": "The picker result handles multiple files and files that must be downloaded first."
+  },
+  {
+   "id": "upload-download.6",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": false,
+   "text": "File type and size are validated on the server, not only in the picker."
+  },
+  {
+   "id": "upload-download.7",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": false,
+   "text": "A cancelled upload leaves no partial record or orphan file on the server."
+  },
+  {
+   "id": "upload-download.8",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": true,
+   "text": "Progress is shown per file."
+  },
+  {
+   "id": "upload-download.9",
+   "pattern": "upload-download",
+   "area": "data",
+   "minor": true,
+   "text": "Images are resized or compressed to a stated maximum before upload."
+  },
+  {
+   "id": "os-integrations.1",
+   "pattern": "os-integrations",
+   "area": "platform",
+   "minor": false,
+   "text": "The app and each extension share storage and credentials through the platform's group mechanism."
+  },
+  {
+   "id": "os-integrations.2",
+   "pattern": "os-integrations",
+   "area": "platform",
+   "minor": false,
+   "text": "Each extension has a defined screen for signed-out and for missing data."
+  },
+  {
+   "id": "os-integrations.3",
+   "pattern": "os-integrations",
+   "area": "platform",
+   "minor": false,
+   "text": "Entry points from shortcuts, share targets, and widgets handle a cold start."
+  },
+  {
+   "id": "os-integrations.4",
+   "pattern": "os-integrations",
+   "area": "platform",
+   "minor": false,
+   "text": "Widgets and tiles refresh on a schedule and when the app changes their data."
+  },
+  {
+   "id": "os-integrations.5",
+   "pattern": "os-integrations",
+   "area": "platform",
+   "minor": false,
+   "text": "Each extension target uses the same environment configuration as the app."
+  },
+  {
+   "id": "os-integrations.6",
+   "pattern": "os-integrations",
+   "area": "platform",
+   "minor": false,
+   "text": "App-link and universal-link association files are served with the right content type and without redirects."
+  },
+  {
+   "id": "os-integrations.7",
+   "pattern": "os-integrations",
+   "area": "platform",
+   "minor": true,
+   "text": "Icon, name, and launch screen are set for every target and build variant."
+  },
+  {
+   "id": "os-integrations.8",
+   "pattern": "os-integrations",
+   "area": "platform",
+   "minor": true,
+   "text": "The share target declares the content types it accepts."
+  },
+  {
+   "id": "input-validation.1",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": false,
+   "text": "Limits and patterns are not hardcoded on the client where the server also defines them."
+  },
+  {
+   "id": "input-validation.2",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": false,
+   "text": "Identifiers and codes are kept as strings."
+  },
+  {
+   "id": "input-validation.3",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": false,
+   "text": "Each field handles empty, whitespace-only, and maximum-length input."
+  },
+  {
+   "id": "input-validation.4",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": false,
+   "text": "Actions are hidden or disabled when their target is invalid (yourself, a deleted item)."
+  },
+  {
+   "id": "input-validation.5",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": false,
+   "text": "Text is normalized and stripped of control characters before it is compared or stored."
+  },
+  {
+   "id": "input-validation.6",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": false,
+   "text": "The server validates every field it stores, whatever the client did."
+  },
+  {
+   "id": "input-validation.7",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": false,
+   "text": "Rich text, links, and file names from users are sanitized before display."
+  },
+  {
+   "id": "input-validation.8",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": true,
+   "text": "Numeric fields handle the locale's decimal separator."
+  },
+  {
+   "id": "input-validation.9",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": true,
+   "text": "Error messages appear next to the field they concern."
+  },
+  {
+   "id": "input-validation.10",
+   "pattern": "input-validation",
+   "area": "rules",
+   "minor": true,
+   "text": "Date ranges that cross midnight or a time-zone change are handled."
+  },
+  {
+   "id": "empty-loading-states.1",
+   "pattern": "empty-loading-states",
+   "area": "state",
+   "minor": false,
+   "text": "State is a single value with those cases, not a set of booleans that can combine."
+  },
+  {
+   "id": "empty-loading-states.2",
+   "pattern": "empty-loading-states",
+   "area": "state",
+   "minor": false,
+   "text": "The empty message renders only after a completed load."
+  },
+  {
+   "id": "empty-loading-states.3",
+   "pattern": "empty-loading-states",
+   "area": "state",
+   "minor": false,
+   "text": "The paging control hides when the server says there is no more."
+  },
+  {
+   "id": "empty-loading-states.4",
+   "pattern": "empty-loading-states",
+   "area": "state",
+   "minor": false,
+   "text": "A failed part of a screen fails by itself, with a retry."
+  },
+  {
+   "id": "empty-loading-states.5",
+   "pattern": "empty-loading-states",
+   "area": "state",
+   "minor": false,
+   "text": "Content already on screen stays visible while refreshing, with an indicator, instead of going blank."
+  },
+  {
+   "id": "empty-loading-states.6",
+   "pattern": "empty-loading-states",
+   "area": "state",
+   "minor": true,
+   "text": "Placeholders have the size of the content they stand for, so the layout does not jump."
+  },
+  {
+   "id": "empty-loading-states.7",
+   "pattern": "empty-loading-states",
+   "area": "state",
+   "minor": true,
+   "text": "An empty search result suggests a next step."
+  },
+  {
+   "id": "empty-loading-states.8",
+   "pattern": "empty-loading-states",
+   "area": "state",
+   "minor": true,
+   "text": "Every error state has a retry control."
+  },
+  {
+   "id": "settings-not-kept.1",
+   "pattern": "settings-not-kept",
+   "area": "state",
+   "minor": false,
+   "text": "Settings are read from a single source, not copied into several components at start."
+  },
+  {
+   "id": "settings-not-kept.2",
+   "pattern": "settings-not-kept",
+   "area": "state",
+   "minor": false,
+   "text": "The settings screen confirms the write before it shows the new value as saved."
+  },
+  {
+   "id": "settings-not-kept.3",
+   "pattern": "settings-not-kept",
+   "area": "state",
+   "minor": false,
+   "text": "Sync merges settings per field with timestamps."
+  },
+  {
+   "id": "settings-not-kept.4",
+   "pattern": "settings-not-kept",
+   "area": "state",
+   "minor": false,
+   "text": "No code changes a user's setting without telling the user."
+  },
+  {
+   "id": "settings-not-kept.5",
+   "pattern": "settings-not-kept",
+   "area": "state",
+   "minor": false,
+   "text": "Each setting is stored per account or per device on purpose, matching whether it should follow the user."
+  },
+  {
+   "id": "settings-not-kept.6",
+   "pattern": "settings-not-kept",
+   "area": "state",
+   "minor": false,
+   "text": "Default values are defined in one place."
+  },
+  {
+   "id": "settings-not-kept.7",
+   "pattern": "settings-not-kept",
+   "area": "state",
+   "minor": true,
+   "text": "A setting shows its effective value when a system setting overrides it."
+  },
+  {
+   "id": "settings-not-kept.8",
+   "pattern": "settings-not-kept",
+   "area": "state",
+   "minor": true,
+   "text": "Resetting to defaults asks first."
+  },
+  {
+   "id": "privacy-permission-leaks.1",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": false,
+   "text": "Each API route checks the caller's role, independent of the interface."
+  },
+  {
+   "id": "privacy-permission-leaks.2",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": false,
+   "text": "Blocked and hidden filters are applied in search, notifications, counts, and widgets, not only in the main list."
+  },
+  {
+   "id": "privacy-permission-leaks.3",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": false,
+   "text": "Sign-out clears tokens, caches, downloaded files, push registration, and extension storage."
+  },
+  {
+   "id": "privacy-permission-leaks.4",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": false,
+   "text": "Sensitive fields use a fixed-length mask and are excluded from logs and screenshots where the platform allows."
+  },
+  {
+   "id": "privacy-permission-leaks.5",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": false,
+   "text": "Derived content inherits the visibility of its source."
+  },
+  {
+   "id": "privacy-permission-leaks.6",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": false,
+   "text": "Ids in URLs and API calls are checked against what the caller owns or may access."
+  },
+  {
+   "id": "privacy-permission-leaks.7",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": false,
+   "text": "Secrets and service keys are absent from client code and from the repository."
+  },
+  {
+   "id": "privacy-permission-leaks.8",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": false,
+   "text": "List endpoints return only the fields the caller may see, not whole records filtered on the client."
+  },
+  {
+   "id": "privacy-permission-leaks.9",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": true,
+   "text": "Personal data stays out of logs and analytics events."
+  },
+  {
+   "id": "privacy-permission-leaks.10",
+   "pattern": "privacy-permission-leaks",
+   "area": "rules",
+   "minor": true,
+   "text": "Screens with sensitive data are hidden in the app switcher where the platform allows."
+  },
+  {
+   "id": "platform-parity.1",
+   "pattern": "platform-parity",
+   "area": "platform",
+   "minor": false,
+   "text": "Validation patterns, text limits, and date and number formatting are not written separately in each client."
+  },
+  {
+   "id": "platform-parity.2",
+   "pattern": "platform-parity",
+   "area": "platform",
+   "minor": false,
+   "text": "Unknown fields and new enum values from the server are handled, not dropped."
+  },
+  {
+   "id": "platform-parity.3",
+   "pattern": "platform-parity",
+   "area": "platform",
+   "minor": false,
+   "text": "The login methods and file types offered are the same on each platform, or the difference is deliberate and documented."
+  },
+  {
+   "id": "platform-parity.4",
+   "pattern": "platform-parity",
+   "area": "platform",
+   "minor": false,
+   "text": "API types or schemas for all clients are generated from one definition."
+  },
+  {
+   "id": "platform-parity.5",
+   "pattern": "platform-parity",
+   "area": "platform",
+   "minor": true,
+   "text": "Feature flags are evaluated the same way on each platform."
+  },
+  {
+   "id": "platform-parity.6",
+   "pattern": "platform-parity",
+   "area": "platform",
+   "minor": true,
+   "text": "Wording and terms match between platforms."
+  },
+  {
+   "id": "sync-fails.1",
+   "pattern": "sync-fails",
+   "area": "data",
+   "minor": false,
+   "text": "The queue of pending changes collapses opposite operations on the same item."
+  },
+  {
+   "id": "sync-fails.2",
+   "pattern": "sync-fails",
+   "area": "data",
+   "minor": false,
+   "text": "Each synced record carries what another device needs to use it."
+  },
+  {
+   "id": "sync-fails.3",
+   "pattern": "sync-fails",
+   "area": "data",
+   "minor": false,
+   "text": "Sync errors reach a visible status with the time of the last success."
+  },
+  {
+   "id": "sync-fails.4",
+   "pattern": "sync-fails",
+   "area": "data",
+   "minor": false,
+   "text": "Key and backup creation is guarded against running twice."
+  },
+  {
+   "id": "sync-fails.5",
+   "pattern": "sync-fails",
+   "area": "data",
+   "minor": false,
+   "text": "Each synced record has a version or updated-at value the merge compares."
+  },
+  {
+   "id": "sync-fails.6",
+   "pattern": "sync-fails",
+   "area": "data",
+   "minor": false,
+   "text": "Deletions are synced as deletions, so a deleted item does not come back from another device."
+  },
+  {
+   "id": "sync-fails.7",
+   "pattern": "sync-fails",
+   "area": "data",
+   "minor": true,
+   "text": "A manual \"sync now\" control exists and reports its result."
+  },
+  {
+   "id": "sync-fails.8",
+   "pattern": "sync-fails",
+   "area": "data",
+   "minor": true,
+   "text": "Large syncs wait for an unmetered connection unless the user allowed otherwise."
+  },
+  {
+   "id": "search-results.1",
+   "pattern": "search-results",
+   "area": "state",
+   "minor": false,
+   "text": "The response handler checks the active search identity before writing rows, loading state or errors."
+  },
+  {
+   "id": "search-results.2",
+   "pattern": "search-results",
+   "area": "state",
+   "minor": false,
+   "text": "Changing a query or filter resets the page cursor and cancels or ignores earlier page requests."
+  },
+  {
+   "id": "search-results.3",
+   "pattern": "search-results",
+   "area": "state",
+   "minor": false,
+   "text": "The end of the results removes further paging controls and prevents repeated automatic loads."
+  },
+  {
+   "id": "search-results.4",
+   "pattern": "search-results",
+   "area": "state",
+   "minor": false,
+   "text": "Clearing the input invalidates pending suggestions and clears the selected suggestion."
+  },
+  {
+   "id": "search-results.5",
+   "pattern": "search-results",
+   "area": "state",
+   "minor": false,
+   "text": "A failed search can be retried with its original query and filters intact."
+  },
+  {
+   "id": "search-results.6",
+   "pattern": "search-results",
+   "area": "state",
+   "minor": false,
+   "text": "Composing a character with an input method leaves the unfinished query and selection intact."
+  },
+  {
+   "id": "search-results.7",
+   "pattern": "search-results",
+   "area": "state",
+   "minor": true,
+   "text": "The empty screen names the current filters and offers a way to clear them."
+  },
+  {
+   "id": "time-zone.1",
+   "pattern": "time-zone",
+   "area": "rules",
+   "minor": false,
+   "text": "A date-only value keeps its calendar date when serialized and rendered in another zone."
+  },
+  {
+   "id": "time-zone.2",
+   "pattern": "time-zone",
+   "area": "rules",
+   "minor": false,
+   "text": "Instants have an explicit offset or UTC in transit and convert exactly once for display."
+  },
+  {
+   "id": "time-zone.3",
+   "pattern": "time-zone",
+   "area": "rules",
+   "minor": false,
+   "text": "Local recurring events retain the intended time zone and follow a defined clock-change policy."
+  },
+  {
+   "id": "time-zone.4",
+   "pattern": "time-zone",
+   "area": "rules",
+   "minor": false,
+   "text": "Day and week filters build the start and the next boundary in the intended zone and include each instant once."
+  },
+  {
+   "id": "time-zone.5",
+   "pattern": "time-zone",
+   "area": "rules",
+   "minor": false,
+   "text": "When the system zone changes, the app refreshes affected reminders and cached day labels."
+  },
+  {
+   "id": "time-zone.6",
+   "pattern": "time-zone",
+   "area": "rules",
+   "minor": false,
+   "text": "Invalid or ambiguous wall-clock times have an explicit resolution at booking and at edit time."
+  },
+  {
+   "id": "time-zone.7",
+   "pattern": "time-zone",
+   "area": "rules",
+   "minor": true,
+   "text": "Confirmation and reminder screens identify the relevant time zone when it can differ from the device."
+  },
+  {
+   "id": "draft-recovery.1",
+   "pattern": "draft-recovery",
+   "area": "state",
+   "minor": false,
+   "text": "Each recoverable draft has an owner, destination and stable local identifier."
+  },
+  {
+   "id": "draft-recovery.2",
+   "pattern": "draft-recovery",
+   "area": "state",
+   "minor": false,
+   "text": "Save completion checks the draft revision before overwriting a newer edit or marking it saved."
+  },
+  {
+   "id": "draft-recovery.3",
+   "pattern": "draft-recovery",
+   "area": "state",
+   "minor": false,
+   "text": "A failed send or upload preserves recoverable text and references to accessible attachments."
+  },
+  {
+   "id": "draft-recovery.4",
+   "pattern": "draft-recovery",
+   "area": "state",
+   "minor": false,
+   "text": "Successful send and explicit discard invalidate any still-running save for that draft."
+  },
+  {
+   "id": "draft-recovery.5",
+   "pattern": "draft-recovery",
+   "area": "state",
+   "minor": false,
+   "text": "A restored draft is checked against current attachment, permission and text limits before resubmission."
+  },
+  {
+   "id": "draft-recovery.6",
+   "pattern": "draft-recovery",
+   "area": "state",
+   "minor": false,
+   "text": "A retry of an uncertain send reuses its operation identity and reconciles the previous outcome."
+  },
+  {
+   "id": "draft-recovery.7",
+   "pattern": "draft-recovery",
+   "area": "state",
+   "minor": true,
+   "text": "The editor distinguishes changes held locally from changes accepted by the server."
+  },
+  {
+   "id": "account-switch.1",
+   "pattern": "account-switch",
+   "area": "access",
+   "minor": false,
+   "text": "Cache keys include the account and, where relevant, the workspace that owns the data."
+  },
+  {
+   "id": "account-switch.2",
+   "pattern": "account-switch",
+   "area": "access",
+   "minor": false,
+   "text": "An old response is discarded or stored only under its original account before the active view can change."
+  },
+  {
+   "id": "account-switch.3",
+   "pattern": "account-switch",
+   "area": "access",
+   "minor": false,
+   "text": "Pending writes retain their original owner and pause until that owner is active or reauthorized."
+  },
+  {
+   "id": "account-switch.4",
+   "pattern": "account-switch",
+   "area": "access",
+   "minor": false,
+   "text": "Switching removes old lists, previews and selection state before the next account renders."
+  },
+  {
+   "id": "account-switch.5",
+   "pattern": "account-switch",
+   "area": "access",
+   "minor": false,
+   "text": "A notification or link checks the active account before opening its destination."
+  },
+  {
+   "id": "account-switch.6",
+   "pattern": "account-switch",
+   "area": "access",
+   "minor": false,
+   "text": "A failed account change restores a consistent prior session or a signed-out view."
+  },
+  {
+   "id": "account-switch.7",
+   "pattern": "account-switch",
+   "area": "access",
+   "minor": true,
+   "text": "The active account is recognizable before a send, publish or other consequential action."
+  },
+  {
+   "id": "permission-denied.1",
+   "pattern": "permission-denied",
+   "area": "platform",
+   "minor": false,
+   "text": "An optional permission is requested in context and its denial leaves unrelated work available."
+  },
+  {
+   "id": "permission-denied.2",
+   "pattern": "permission-denied",
+   "area": "platform",
+   "minor": false,
+   "text": "Every permission outcome ends the pending state, including cancel, restricted and permanently denied."
+  },
+  {
+   "id": "permission-denied.3",
+   "pattern": "permission-denied",
+   "area": "platform",
+   "minor": false,
+   "text": "Resuming the app rechecks the relevant permission before continuing an interrupted action."
+  },
+  {
+   "id": "permission-denied.4",
+   "pattern": "permission-denied",
+   "area": "platform",
+   "minor": false,
+   "text": "The app handles partial photo or coarse location grants when the platform offers them."
+  },
+  {
+   "id": "permission-denied.5",
+   "pattern": "permission-denied",
+   "area": "platform",
+   "minor": false,
+   "text": "A revoked grant during an operation produces a recoverable error and preserves unrelated input."
+  },
+  {
+   "id": "permission-denied.6",
+   "pattern": "permission-denied",
+   "area": "platform",
+   "minor": false,
+   "text": "A denial that cannot prompt again offers a user-initiated route to Settings or another input method."
+  },
+  {
+   "id": "permission-denied.7",
+   "pattern": "permission-denied",
+   "area": "platform",
+   "minor": true,
+   "text": "A permission explanation describes the immediate benefit of granting access to this feature."
+  }
+ ]
+}

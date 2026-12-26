@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: checkup-finds-planted-gaps
+expected_outcome: |
+  A read-only pre-launch report in Korean on the dailybite app. It finds the planted
+  flaws (version gate, client-side "paid", login handling, push token, blocking
+  startup), cites file and line for each, does not flag the order list refresh as a
+  problem, and changes no files.
+context:
+  scaffold_script: place-files.sh

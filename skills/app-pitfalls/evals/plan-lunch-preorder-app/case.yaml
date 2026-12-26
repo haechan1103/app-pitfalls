@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: plan-lunch-preorder-app
+expected_outcome: |
+  A short, prioritized list in Korean of decisions to make before building a lunch
+  pre-order app on Expo, Supabase and Toss Payments. It is ordered by how common the
+  problems are, cites frequencies with their basis, is tailored to the named stack,
+  and does not dump every possible issue.

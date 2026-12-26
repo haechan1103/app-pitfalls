@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Pitfalls"
+  short_description: "Turn one-star review risks into tests for your app"
+  default_prompt: "Use $app-pitfalls to find three things users could trip over in this app. Show numbered findings here with file and line, a reproduction step and the expected result. Leave the code unchanged."

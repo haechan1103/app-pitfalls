@@ -1,0 +1,1161 @@
+{
+  "version": 3,
+  "catalog": {
+    "patterns": 53,
+    "checks": 440,
+    "minor_checks": 107
+  },
+  "reviews": {
+    "source": "Public App Store customer reviews (1-3 stars) of charted apps, labelled as product malfunctions",
+    "total": 1688,
+    "apps": 440,
+    "countries": [
+      "br",
+      "es",
+      "fr",
+      "jp",
+      "kr",
+      "us"
+    ],
+    "period": {
+      "from": "2026-11-02",
+      "to": "2026-11-30"
+    },
+    "unmatched": 334
+  },
+  "issues": {
+    "source": "Bug issues closed as completed in the public trackers of open-source apps, labelled by title",
+    "total": 10700,
+    "apps": 34,
+    "projects": [
+      "AntennaPod/AntennaPod",
+      "Automattic/pocket-casts-android",
+      "Automattic/pocket-casts-ios",
+      "Expensify/App",
+      "FossifyOrg/Calendar",
+      "FossifyOrg/Gallery",
+      "ReadYouApp/ReadYou",
+      "RocketChat/Rocket.Chat.ReactNative",
+      "ankidroid/Anki-Android",
+      "bitwarden/android",
+      "bitwarden/ios",
+      "bluesky-social/social-app",
+      "duckduckgo/Android",
+      "element-hq/element-x-android",
+      "element-hq/element-x-ios",
+      "home-assistant/android",
+      "home-assistant/iOS",
+      "jellyfin/Swiftfin",
+      "jellyfin/jellyfin-android",
+      "mastodon/mastodon-ios",
+      "mozilla-mobile/firefox-ios",
+      "nextcloud/android",
+      "nextcloud/ios",
+      "nextcloud/talk-ios",
+      "openhab/openhab-android",
+      "organicmaps/organicmaps",
+      "owncloud/android",
+      "streetcomplete/StreetComplete",
+      "tutao/tutanota",
+      "woocommerce/woocommerce-android",
+      "woocommerce/woocommerce-ios",
+      "wordpress-mobile/WordPress-Android",
+      "wordpress-mobile/WordPress-iOS",
+      "zotero/zotero-ios"
+    ],
+    "kinds": [
+      "browser",
+      "calendar",
+      "calls and conferencing",
+      "commerce",
+      "education",
+      "email",
+      "expenses and payments",
+      "feed reader",
+      "files and sync",
+      "maps and navigation",
+      "messaging",
+      "password manager",
+      "photo gallery",
+      "podcasts",
+      "publishing",
+      "research",
+      "smart home",
+      "social",
+      "video streaming"
+    ],
+    "period": {
+      "from": "2013-09-22",
+      "to": "2026-12-25"
+    },
+    "set_aside": 225,
+    "unmatched": 4129,
+    "with_merged_pr": 4009,
+    "limit": 500
+  },
+  "patterns": [
+    {
+      "id": "login-fails",
+      "area": "access",
+      "checks": 9,
+      "count": 155,
+      "share": 0.092,
+      "apps": 75,
+      "issue_count": 321,
+      "issue_share": 0.03,
+      "issue_apps": 31,
+      "issue_merged_prs": 111
+    },
+    {
+      "id": "login-loop",
+      "area": "access",
+      "checks": 6,
+      "count": 13,
+      "share": 0.008,
+      "apps": 8,
+      "issue_count": 4,
+      "issue_share": 0.0,
+      "issue_apps": 3,
+      "issue_merged_prs": 0
+    },
+    {
+      "id": "logged-out",
+      "area": "access",
+      "checks": 9,
+      "count": 41,
+      "share": 0.024,
+      "apps": 30,
+      "issue_count": 46,
+      "issue_share": 0.004,
+      "issue_apps": 20,
+      "issue_merged_prs": 19
+    },
+    {
+      "id": "verification-code",
+      "area": "access",
+      "checks": 8,
+      "count": 23,
+      "share": 0.014,
+      "apps": 16,
+      "issue_count": 16,
+      "issue_share": 0.001,
+      "issue_apps": 9,
+      "issue_merged_prs": 5
+    },
+    {
+      "id": "password-reset",
+      "area": "access",
+      "checks": 6,
+      "count": 16,
+      "share": 0.009,
+      "apps": 12,
+      "issue_count": 1,
+      "issue_share": 0.0,
+      "issue_apps": 1,
+      "issue_merged_prs": 0
+    },
+    {
+      "id": "signup-blocked",
+      "area": "access",
+      "checks": 7,
+      "count": 34,
+      "share": 0.02,
+      "apps": 32,
+      "issue_count": 49,
+      "issue_share": 0.005,
+      "issue_apps": 18,
+      "issue_merged_prs": 22
+    },
+    {
+      "id": "identity-check",
+      "area": "access",
+      "checks": 6,
+      "count": 26,
+      "share": 0.015,
+      "apps": 18,
+      "issue_count": 41,
+      "issue_share": 0.004,
+      "issue_apps": 7,
+      "issue_merged_prs": 11
+    },
+    {
+      "id": "account-blocked",
+      "area": "access",
+      "checks": 5,
+      "count": 16,
+      "share": 0.009,
+      "apps": 15,
+      "issue_count": 2,
+      "issue_share": 0.0,
+      "issue_apps": 2,
+      "issue_merged_prs": 1
+    },
+    {
+      "id": "forced-update-loop",
+      "area": "updates",
+      "checks": 9,
+      "count": 36,
+      "share": 0.021,
+      "apps": 12,
+      "issue_count": 9,
+      "issue_share": 0.001,
+      "issue_apps": 7,
+      "issue_merged_prs": 3
+    },
+    {
+      "id": "broke-after-update",
+      "area": "updates",
+      "checks": 8,
+      "count": 91,
+      "share": 0.054,
+      "apps": 58,
+      "issue_count": 19,
+      "issue_share": 0.002,
+      "issue_apps": 11,
+      "issue_merged_prs": 5
+    },
+    {
+      "id": "device-compat",
+      "area": "updates",
+      "checks": 7,
+      "count": 40,
+      "share": 0.024,
+      "apps": 29,
+      "issue_count": 630,
+      "issue_share": 0.059,
+      "issue_apps": 34,
+      "issue_merged_prs": 266
+    },
+    {
+      "id": "wont-open",
+      "area": "stability",
+      "checks": 9,
+      "count": 97,
+      "share": 0.057,
+      "apps": 52,
+      "issue_count": 86,
+      "issue_share": 0.008,
+      "issue_apps": 26,
+      "issue_merged_prs": 28
+    },
+    {
+      "id": "crash-freeze",
+      "area": "stability",
+      "checks": 10,
+      "count": 143,
+      "share": 0.085,
+      "apps": 99,
+      "issue_count": 1108,
+      "issue_share": 0.104,
+      "issue_apps": 34,
+      "issue_merged_prs": 425
+    },
+    {
+      "id": "slow-heavy",
+      "area": "stability",
+      "checks": 9,
+      "count": 84,
+      "share": 0.05,
+      "apps": 60,
+      "issue_count": 151,
+      "issue_share": 0.014,
+      "issue_apps": 31,
+      "issue_merged_prs": 42
+    },
+    {
+      "id": "server-network",
+      "area": "stability",
+      "checks": 13,
+      "count": 62,
+      "share": 0.037,
+      "apps": 42,
+      "issue_count": 346,
+      "issue_share": 0.032,
+      "issue_apps": 31,
+      "issue_merged_prs": 105
+    },
+    {
+      "id": "core-task-blocked",
+      "area": "stability",
+      "checks": 10,
+      "count": 43,
+      "share": 0.025,
+      "apps": 22,
+      "issue_count": 3,
+      "issue_share": 0.0,
+      "issue_apps": 2,
+      "issue_merged_prs": 3
+    },
+    {
+      "id": "vague-not-working",
+      "area": "stability",
+      "checks": 7,
+      "count": 49,
+      "share": 0.029,
+      "apps": 34,
+      "issue_count": 2,
+      "issue_share": 0.0,
+      "issue_apps": 1,
+      "issue_merged_prs": 0
+    },
+    {
+      "id": "payment-fails",
+      "area": "money",
+      "checks": 10,
+      "count": 56,
+      "share": 0.033,
+      "apps": 38,
+      "issue_count": 9,
+      "issue_share": 0.001,
+      "issue_apps": 3,
+      "issue_merged_prs": 2
+    },
+    {
+      "id": "paid-not-delivered",
+      "area": "money",
+      "checks": 10,
+      "count": 29,
+      "share": 0.017,
+      "apps": 25,
+      "issue_count": 8,
+      "issue_share": 0.001,
+      "issue_apps": 6,
+      "issue_merged_prs": 4
+    },
+    {
+      "id": "rewards-coupons",
+      "area": "money",
+      "checks": 9,
+      "count": 67,
+      "share": 0.04,
+      "apps": 47,
+      "issue_count": 42,
+      "issue_share": 0.004,
+      "issue_apps": 13,
+      "issue_merged_prs": 19
+    },
+    {
+      "id": "cancel-refund",
+      "area": "money",
+      "checks": 11,
+      "count": 43,
+      "share": 0.025,
+      "apps": 32,
+      "issue_count": 67,
+      "issue_share": 0.006,
+      "issue_apps": 20,
+      "issue_merged_prs": 31
+    },
+    {
+      "id": "data-lost",
+      "area": "data",
+      "checks": 9,
+      "count": 41,
+      "share": 0.024,
+      "apps": 33,
+      "issue_count": 200,
+      "issue_share": 0.019,
+      "issue_apps": 32,
+      "issue_merged_prs": 68
+    },
+    {
+      "id": "stale-wrong-data",
+      "area": "data",
+      "checks": 10,
+      "count": 93,
+      "share": 0.055,
+      "apps": 59,
+      "issue_count": 459,
+      "issue_share": 0.043,
+      "issue_apps": 34,
+      "issue_merged_prs": 192
+    },
+    {
+      "id": "location-address",
+      "area": "data",
+      "checks": 8,
+      "count": 48,
+      "share": 0.028,
+      "apps": 29,
+      "issue_count": 318,
+      "issue_share": 0.03,
+      "issue_apps": 29,
+      "issue_merged_prs": 122
+    },
+    {
+      "id": "notifications",
+      "area": "data",
+      "checks": 9,
+      "count": 51,
+      "share": 0.03,
+      "apps": 38,
+      "issue_count": 453,
+      "issue_share": 0.042,
+      "issue_apps": 31,
+      "issue_merged_prs": 171
+    },
+    {
+      "id": "redesign-regression",
+      "area": "interface",
+      "checks": 6,
+      "count": 61,
+      "share": 0.036,
+      "apps": 37,
+      "issue_count": 7,
+      "issue_share": 0.001,
+      "issue_apps": 6,
+      "issue_merged_prs": 2
+    },
+    {
+      "id": "confusing-ui",
+      "area": "interface",
+      "checks": 8,
+      "count": 30,
+      "share": 0.018,
+      "apps": 27,
+      "issue_count": 15,
+      "issue_share": 0.001,
+      "issue_apps": 9,
+      "issue_merged_prs": 2
+    },
+    {
+      "id": "layout-input",
+      "area": "interface",
+      "checks": 10,
+      "count": 55,
+      "share": 0.033,
+      "apps": 43,
+      "issue_count": 669,
+      "issue_share": 0.063,
+      "issue_apps": 33,
+      "issue_merged_prs": 260
+    },
+    {
+      "id": "ads-interruptions",
+      "area": "interface",
+      "checks": 7,
+      "count": 62,
+      "share": 0.037,
+      "apps": 42,
+      "issue_count": 63,
+      "issue_share": 0.006,
+      "issue_apps": 21,
+      "issue_merged_prs": 18
+    },
+    {
+      "id": "links-navigation",
+      "area": "interface",
+      "checks": 10,
+      "count": 6,
+      "share": 0.004,
+      "apps": 6,
+      "issue_count": 121,
+      "issue_share": 0.011,
+      "issue_apps": 30,
+      "issue_merged_prs": 49
+    },
+    {
+      "id": "bars-wrong-screen",
+      "area": "interface",
+      "checks": 8,
+      "count": 3,
+      "share": 0.002,
+      "apps": 3,
+      "issue_count": 21,
+      "issue_share": 0.002,
+      "issue_apps": 17,
+      "issue_merged_prs": 6
+    },
+    {
+      "id": "device-connection",
+      "area": "connected",
+      "checks": 9,
+      "count": 65,
+      "share": 0.039,
+      "apps": 27,
+      "issue_count": 102,
+      "issue_share": 0.01,
+      "issue_apps": 22,
+      "issue_merged_prs": 36
+    },
+    {
+      "id": "media-playback",
+      "area": "connected",
+      "checks": 9,
+      "count": 53,
+      "share": 0.031,
+      "apps": 21,
+      "issue_count": 771,
+      "issue_share": 0.072,
+      "issue_apps": 27,
+      "issue_merged_prs": 310
+    },
+    {
+      "id": "service-ops",
+      "area": "beyond",
+      "checks": 8,
+      "count": 50,
+      "share": 0.03,
+      "apps": 25,
+      "issue_count": 23,
+      "issue_share": 0.002,
+      "issue_apps": 14,
+      "issue_merged_prs": 15
+    },
+    {
+      "id": "support-unreachable",
+      "area": "beyond",
+      "checks": 6,
+      "count": 51,
+      "share": 0.03,
+      "apps": 42,
+      "issue_count": 127,
+      "issue_share": 0.012,
+      "issue_apps": 30,
+      "issue_merged_prs": 56
+    },
+    {
+      "id": "scroll-state-lost",
+      "area": "state",
+      "checks": 7,
+      "count": 3,
+      "share": 0.002,
+      "apps": 3,
+      "issue_count": 39,
+      "issue_share": 0.004,
+      "issue_apps": 17,
+      "issue_merged_prs": 21
+    },
+    {
+      "id": "duplicate-actions",
+      "area": "state",
+      "checks": 8,
+      "count": 10,
+      "share": 0.006,
+      "apps": 9,
+      "issue_count": 119,
+      "issue_share": 0.011,
+      "issue_apps": 27,
+      "issue_merged_prs": 43
+    },
+    {
+      "id": "i18n-rtl-ime",
+      "area": "platform",
+      "checks": 10,
+      "count": 10,
+      "share": 0.006,
+      "apps": 7,
+      "issue_count": 235,
+      "issue_share": 0.022,
+      "issue_apps": 31,
+      "issue_merged_prs": 102
+    },
+    {
+      "id": "dark-mode",
+      "area": "platform",
+      "checks": 8,
+      "count": 1,
+      "share": 0.001,
+      "apps": 1,
+      "issue_count": 141,
+      "issue_share": 0.013,
+      "issue_apps": 31,
+      "issue_merged_prs": 66
+    },
+    {
+      "id": "accessibility",
+      "area": "platform",
+      "checks": 10,
+      "count": 8,
+      "share": 0.005,
+      "apps": 8,
+      "issue_count": 139,
+      "issue_share": 0.013,
+      "issue_apps": 22,
+      "issue_merged_prs": 87
+    },
+    {
+      "id": "upload-download",
+      "area": "data",
+      "checks": 9,
+      "count": 16,
+      "share": 0.009,
+      "apps": 14,
+      "issue_count": 715,
+      "issue_share": 0.067,
+      "issue_apps": 31,
+      "issue_merged_prs": 235
+    },
+    {
+      "id": "os-integrations",
+      "area": "platform",
+      "checks": 8,
+      "count": 7,
+      "share": 0.004,
+      "apps": 7,
+      "issue_count": 510,
+      "issue_share": 0.048,
+      "issue_apps": 34,
+      "issue_merged_prs": 257
+    },
+    {
+      "id": "input-validation",
+      "area": "rules",
+      "checks": 10,
+      "count": 6,
+      "share": 0.004,
+      "apps": 5,
+      "issue_count": 58,
+      "issue_share": 0.005,
+      "issue_apps": 20,
+      "issue_merged_prs": 25
+    },
+    {
+      "id": "empty-loading-states",
+      "area": "state",
+      "checks": 8,
+      "count": 4,
+      "share": 0.002,
+      "apps": 4,
+      "issue_count": 94,
+      "issue_share": 0.009,
+      "issue_apps": 24,
+      "issue_merged_prs": 35
+    },
+    {
+      "id": "settings-not-kept",
+      "area": "state",
+      "checks": 8,
+      "count": 12,
+      "share": 0.007,
+      "apps": 11,
+      "issue_count": 54,
+      "issue_share": 0.005,
+      "issue_apps": 23,
+      "issue_merged_prs": 22
+    },
+    {
+      "id": "privacy-permission-leaks",
+      "area": "rules",
+      "checks": 10,
+      "count": 4,
+      "share": 0.002,
+      "apps": 4,
+      "issue_count": 99,
+      "issue_share": 0.009,
+      "issue_apps": 23,
+      "issue_merged_prs": 37
+    },
+    {
+      "id": "platform-parity",
+      "area": "platform",
+      "checks": 6,
+      "count": 3,
+      "share": 0.002,
+      "apps": 2,
+      "issue_count": 20,
+      "issue_share": 0.002,
+      "issue_apps": 8,
+      "issue_merged_prs": 7
+    },
+    {
+      "id": "sync-fails",
+      "area": "data",
+      "checks": 8,
+      "count": 8,
+      "share": 0.005,
+      "apps": 7,
+      "issue_count": 204,
+      "issue_share": 0.019,
+      "issue_apps": 28,
+      "issue_merged_prs": 54
+    },
+    {
+      "id": "search-results",
+      "area": "state",
+      "checks": 7,
+      "count": 13,
+      "share": 0.008,
+      "apps": 9,
+      "issue_count": 136,
+      "issue_share": 0.013,
+      "issue_apps": 29,
+      "issue_merged_prs": 54
+    },
+    {
+      "id": "time-zone",
+      "area": "rules",
+      "checks": 7,
+      "count": 4,
+      "share": 0.002,
+      "apps": 4,
+      "issue_count": 49,
+      "issue_share": 0.005,
+      "issue_apps": 15,
+      "issue_merged_prs": 20
+    },
+    {
+      "id": "draft-recovery",
+      "area": "state",
+      "checks": 7,
+      "count": 0,
+      "share": 0.0,
+      "apps": 0,
+      "issue_count": 23,
+      "issue_share": 0.002,
+      "issue_apps": 8,
+      "issue_merged_prs": 14
+    },
+    {
+      "id": "account-switch",
+      "area": "access",
+      "checks": 7,
+      "count": 2,
+      "share": 0.001,
+      "apps": 2,
+      "issue_count": 25,
+      "issue_share": 0.002,
+      "issue_apps": 13,
+      "issue_merged_prs": 6
+    },
+    {
+      "id": "permission-denied",
+      "area": "platform",
+      "checks": 7,
+      "count": 1,
+      "share": 0.001,
+      "apps": 1,
+      "issue_count": 22,
+      "issue_share": 0.002,
+      "issue_apps": 14,
+      "issue_merged_prs": 11
+    }
+  ],
+  "app_types": [
+    {
+      "id": "commerce",
+      "title": "Shopping and commerce",
+      "complaints": 162,
+      "top": [
+        {
+          "id": "rewards-coupons",
+          "count": 33,
+          "share": 0.204
+        },
+        {
+          "id": "service-ops",
+          "count": 20,
+          "share": 0.123
+        },
+        {
+          "id": "cancel-refund",
+          "count": 14,
+          "share": 0.086
+        },
+        {
+          "id": "crash-freeze",
+          "count": 10,
+          "share": 0.062
+        },
+        {
+          "id": "broke-after-update",
+          "count": 10,
+          "share": 0.062
+        },
+        {
+          "id": "slow-heavy",
+          "count": 10,
+          "share": 0.062
+        }
+      ]
+    },
+    {
+      "id": "fintech",
+      "title": "Banking, payments, and fintech",
+      "complaints": 178,
+      "top": [
+        {
+          "id": "payment-fails",
+          "count": 36,
+          "share": 0.202
+        },
+        {
+          "id": "login-fails",
+          "count": 26,
+          "share": 0.146
+        },
+        {
+          "id": "rewards-coupons",
+          "count": 14,
+          "share": 0.079
+        },
+        {
+          "id": "paid-not-delivered",
+          "count": 12,
+          "share": 0.067
+        },
+        {
+          "id": "slow-heavy",
+          "count": 12,
+          "share": 0.067
+        },
+        {
+          "id": "stale-wrong-data",
+          "count": 11,
+          "share": 0.062
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel, transport, and vehicles",
+      "complaints": 134,
+      "top": [
+        {
+          "id": "location-address",
+          "count": 22,
+          "share": 0.164
+        },
+        {
+          "id": "device-connection",
+          "count": 16,
+          "share": 0.119
+        },
+        {
+          "id": "core-task-blocked",
+          "count": 11,
+          "share": 0.082
+        },
+        {
+          "id": "stale-wrong-data",
+          "count": 9,
+          "share": 0.067
+        },
+        {
+          "id": "login-fails",
+          "count": 7,
+          "share": 0.052
+        },
+        {
+          "id": "support-unreachable",
+          "count": 7,
+          "share": 0.052
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "Food and delivery",
+      "complaints": 90,
+      "top": [
+        {
+          "id": "service-ops",
+          "count": 25,
+          "share": 0.278
+        },
+        {
+          "id": "stale-wrong-data",
+          "count": 16,
+          "share": 0.178
+        },
+        {
+          "id": "location-address",
+          "count": 11,
+          "share": 0.122
+        },
+        {
+          "id": "cancel-refund",
+          "count": 8,
+          "share": 0.089
+        },
+        {
+          "id": "core-task-blocked",
+          "count": 8,
+          "share": 0.089
+        },
+        {
+          "id": "rewards-coupons",
+          "count": 8,
+          "share": 0.089
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Media, streaming, and games",
+      "complaints": 149,
+      "top": [
+        {
+          "id": "media-playback",
+          "count": 36,
+          "share": 0.242
+        },
+        {
+          "id": "ads-interruptions",
+          "count": 17,
+          "share": 0.114
+        },
+        {
+          "id": "crash-freeze",
+          "count": 12,
+          "share": 0.081
+        },
+        {
+          "id": "broke-after-update",
+          "count": 8,
+          "share": 0.054
+        },
+        {
+          "id": "server-network",
+          "count": 7,
+          "share": 0.047
+        },
+        {
+          "id": "wont-open",
+          "count": 4,
+          "share": 0.027
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health and fitness",
+      "complaints": 51,
+      "top": [
+        {
+          "id": "stale-wrong-data",
+          "count": 9,
+          "share": 0.176
+        },
+        {
+          "id": "data-lost",
+          "count": 8,
+          "share": 0.157
+        },
+        {
+          "id": "crash-freeze",
+          "count": 5,
+          "share": 0.098
+        },
+        {
+          "id": "sync-fails",
+          "count": 4,
+          "share": 0.078
+        },
+        {
+          "id": "ads-interruptions",
+          "count": 3,
+          "share": 0.059
+        },
+        {
+          "id": "notifications",
+          "count": 3,
+          "share": 0.059
+        }
+      ]
+    },
+    {
+      "id": "smarthome",
+      "title": "Smart home, cameras, and security",
+      "complaints": 76,
+      "top": [
+        {
+          "id": "device-connection",
+          "count": 33,
+          "share": 0.434
+        },
+        {
+          "id": "server-network",
+          "count": 10,
+          "share": 0.132
+        },
+        {
+          "id": "crash-freeze",
+          "count": 9,
+          "share": 0.118
+        },
+        {
+          "id": "slow-heavy",
+          "count": 8,
+          "share": 0.105
+        },
+        {
+          "id": "login-fails",
+          "count": 5,
+          "share": 0.066
+        },
+        {
+          "id": "notifications",
+          "count": 4,
+          "share": 0.053
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "title": "Government and public services",
+      "complaints": 28,
+      "top": [
+        {
+          "id": "login-fails",
+          "count": 13,
+          "share": 0.464
+        },
+        {
+          "id": "login-loop",
+          "count": 6,
+          "share": 0.214
+        },
+        {
+          "id": "crash-freeze",
+          "count": 5,
+          "share": 0.179
+        },
+        {
+          "id": "verification-code",
+          "count": 3,
+          "share": 0.107
+        },
+        {
+          "id": "signup-blocked",
+          "count": 3,
+          "share": 0.107
+        },
+        {
+          "id": "identity-check",
+          "count": 2,
+          "share": 0.071
+        }
+      ]
+    },
+    {
+      "id": "telecom",
+      "title": "Telecom and carriers",
+      "complaints": 36,
+      "top": [
+        {
+          "id": "server-network",
+          "count": 7,
+          "share": 0.194
+        },
+        {
+          "id": "stale-wrong-data",
+          "count": 3,
+          "share": 0.083
+        },
+        {
+          "id": "identity-check",
+          "count": 2,
+          "share": 0.056
+        },
+        {
+          "id": "core-task-blocked",
+          "count": 2,
+          "share": 0.056
+        },
+        {
+          "id": "payment-fails",
+          "count": 2,
+          "share": 0.056
+        },
+        {
+          "id": "wont-open",
+          "count": 2,
+          "share": 0.056
+        }
+      ]
+    }
+  ],
+  "screen": {
+    "total": 46387,
+    "apps": 3058,
+    "period": {
+      "from": "2026-10-29",
+      "to": "2026-12-24"
+    },
+    "countries": [
+      "br",
+      "es",
+      "fr",
+      "jp",
+      "kr",
+      "us"
+    ],
+    "languages": [
+      "en",
+      "es",
+      "fr",
+      "ja",
+      "ko",
+      "pt"
+    ],
+    "ratings": {
+      "1": 33846,
+      "2": 6135,
+      "3": 6406
+    },
+    "with_mentions": 4546,
+    "topics": [
+      {
+        "id": "crash-freeze",
+        "count": 1115,
+        "apps": 532
+      },
+      {
+        "id": "notifications",
+        "count": 932,
+        "apps": 482
+      },
+      {
+        "id": "broke-after-update",
+        "count": 912,
+        "apps": 404
+      },
+      {
+        "id": "login-fails",
+        "count": 659,
+        "apps": 382
+      },
+      {
+        "id": "wont-open",
+        "count": 474,
+        "apps": 226
+      },
+      {
+        "id": "slow-heavy",
+        "count": 362,
+        "apps": 241
+      },
+      {
+        "id": "logged-out",
+        "count": 143,
+        "apps": 103
+      },
+      {
+        "id": "verification-code",
+        "count": 94,
+        "apps": 78
+      },
+      {
+        "id": "empty-loading-states",
+        "count": 90,
+        "apps": 65
+      },
+      {
+        "id": "sync-fails",
+        "count": 72,
+        "apps": 47
+      },
+      {
+        "id": "data-lost",
+        "count": 62,
+        "apps": 48
+      },
+      {
+        "id": "paid-not-delivered",
+        "count": 52,
+        "apps": 50
+      }
+    ]
+  }
+}
