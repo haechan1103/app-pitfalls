@@ -1,10 +1,32 @@
 # App Pitfalls
 
-**What would make someone leave your app a one-star review?**
+**What would make someone leave your app a one-star review?**<br>
+**내 앱에 별점 1점이 달린다면 어디에서 막혔을까?**
 
-Ask Codex, Claude Code or Cursor to follow three possible failure paths through your code. Read the findings **right in your terminal or desktop chat**. Bring your own reviews to decide which flows to inspect first.
+App Pitfalls helps Codex, Claude Code and Cursor trace potential bugs in your code. See the file, line and steps to reproduce each issue right in your terminal or chat.
 
-[한국어로 읽기](README.ko.md) · [Browse the 53 patterns](skills/app-pitfalls/references/index.md) · [How the samples were counted](METHOD.md)
+Codex, Claude Code, Cursor에서 앱 코드를 따라가며 사용자가 막힐 만한 곳을 찾습니다. 파일과 줄 번호, 재현 방법을 터미널이나 대화창에서 바로 확인하세요.
+
+[🇺🇸 English guide](#english-guide) · [🇰🇷 한국어 사용법](README.ko.md) · [Download ZIP · ZIP 받기](https://github.com/haechan1103/app-pitfalls/releases/latest/download/app-pitfalls.zip)
+
+## Quick start · 바로 시작하기
+
+Run this command in your project folder, choose your tools and open a new chat.<br>
+프로젝트 폴더에서 아래 명령을 실행하고 사용할 도구를 선택한 뒤 새 대화를 여세요.
+
+```sh
+npx skills add haechan1103/app-pitfalls --skill app-pitfalls
+```
+
+**Codex** `$app-pitfalls` · **Claude Code** `/app-pitfalls`
+
+> Find three things that could earn this app a one-star review. Show me how to reproduce each one. Leave the code unchanged.
+>
+> 이 앱에 별점 1점이 달릴 만한 문제 3개를 찾아줘. 각각 어떻게 재현하는지 알려줘. 코드는 고치지 마.
+
+## English guide
+
+Here’s an example from DailyBite, a fictional ordering app.
 
 > **1. A newer build can get stuck on the update screen.**
 >
@@ -14,17 +36,11 @@ Ask Codex, Claude Code or Cursor to follow three possible failure paths through 
 >
 > **Expected**　The app opens. Compare numeric segments and keep this pair as a regression test.
 
-This example comes from DailyBite, a fictional ordering app. Continue the conversation with **“Write a test for #1.”**
-
-## Try it on your app
+Continue the conversation with **“Write a test for #1.”**
 
 ### With your project open
 
-Run the [skills CLI](https://github.com/vercel-labs/skills) once in the project folder. Choose one or more agents, then open a fresh conversation.
-
-```sh
-npx skills add haechan1103/app-pitfalls --skill app-pitfalls
-```
+After installing with the [skills CLI](https://github.com/vercel-labs/skills), try a prompt for your tool. Add a review export to prioritize the problems your users mention most.
 
 | Tool | Try this in the conversation |
 |---|---|
@@ -90,6 +106,8 @@ Read a saved checkup with `python3 "$SK/scripts/report.py" --project "$APP"`. Ap
 Use `--changed` for local changes since HEAD, `--base <ref>` to compare against a branch or commit, or `--lang ko` for Korean. [Review formats and examples](skills/app-pitfalls/references/feedback.md) · [How scoring works](skills/app-pitfalls/references/checkup.md)
 
 ## What the numbers mean
+
+[Browse the 53 patterns](skills/app-pitfalls/references/index.md) · [How the samples were counted](METHOD.md)
 
 - **46,387** one- to three-star reviews across **3,058** charted iOS apps were screened for phrases in six languages. A smaller subset of **1,688** reviews classified as malfunctions supplies the review ranking.
 - **10,700** bug-labelled reports closed as completed across **34** public repositories supply a separate ranking. **4,009** link to a merged pull request.
